@@ -104,17 +104,7 @@
         "actionType": "BOOK",
         "url": "https://app.trycents.com/new-order/OW43/home?utm_source=gbp&utm_medium=post&utm_campaign=2026-10-saratoga&utm_content=card-27"
       }
-    },
-    {
-      "date": "2026-11-27",
-      "card": "TESTE_A",
-      "filename": "CARD_TESTE_A.jpg",
-      "description": "How does laundry pickup work in East Boston? Put your clothes in any bag, leave it at your door, and Neptune Laundry picks it up. You don't need to be home and you don't need to sort. Our own staff washes, dries and folds everything in our own stores, then brings it back to your door, usually the next day.\n\nFree pickup and delivery covers 14 cities and towns around Boston, including East Boston, Revere, Chelsea, Winthrop, Everett and Malden, and runs from our laundromat at 489 Saratoga Street in East Boston, MA. Family-owned since 1999.\n\nDecember fills the hamper fast. Use code FIRST20 for $20 off your first pickup order, then tap Book to schedule online or in the Neptune Laundry app.",
-      "cta": {
-        "actionType": "BOOK",
-        "url": "https://app.trycents.com/order/business/OGoy/home?utm_source=gbp&utm_medium=post&utm_campaign=neptune-saratoga-2026-11&utm_content=card-1"
-      }
     }
   ],
-  "nota": "O post de 02/11 (CARD28, card de reserva) foi publicado a mao as 00h55 EST e a entrada foi removida para o cron nao repetir."
+  "nota": "O post de 02/11 (CARD28, card de reserva) foi publicado a mao as 00h55 EST e a entrada foi removida para o cron nao repetir. Post teste 27/11 (CARD_TESTE_A, foto real + logo do site, CTA OGoy) publicado a mao as 18h42 EST; entrada removida para o cron nao repetir."
 }
