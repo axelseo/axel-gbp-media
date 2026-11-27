@@ -1,170 +1,278 @@
 {
- "cliente": "axel",
- "nome": "Axel SEO",
- "mes": "2026-12",
- "github_username": "axelseo",
- "repo": "axel-gbp-media",
- "language": "pt-BR",
- "account_id": "accounts/108666439194634918108",
- "location_id": "locations/6201528094579927400",
- "data_inicio": "2026-12-01",
- "data_fim": "2026-12-29",
- "posts": [
-  {
-   "date": "2026-12-01",
-   "card": 18,
-   "filename": "videos/D1.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/D1.mp4",
-   "description": "As IAs que buscam na internet montam a resposta com o que encontram escrito sobre o negócio: site, ficha, avaliações, notícias. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=D1"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "card": 19,
-   "filename": "videos/A7.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/A7.mp4",
-   "description": "Nome, endereço ou região e telefone precisam aparecer do mesmo jeito no site e na ficha do Google. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=A7"
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "card": 20,
-   "filename": "videos/B7.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/B7.mp4",
-   "description": "Anúncio local precisa ter a região definida igual no anúncio, no site e na ficha do Google. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=B7"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "card": 21,
-   "filename": "videos/D2.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/D2.mp4",
-   "description": "Não existe truque para aparecer na resposta da IA do Google. Valem as mesmas boas práticas de sempre, segundo o próprio Google. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=D2"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "card": 22,
-   "filename": "videos/A8.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/A8.mp4",
-   "description": "Uma página para cada serviço principal ajuda a pessoa a decidir e deixa claro o que você faz. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=A8"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "card": 23,
-   "filename": "videos/B8.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/B8.mp4",
-   "description": "Sem medir de onde vem o cliente, toda decisão sobre anúncio vira chute. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=B8"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "card": 24,
-   "filename": "videos/D3.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/D3.mp4",
-   "description": "A IA e o cliente entendem frases claras, o que você faz, onde e como funciona, não frase bonita e vaga. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=D3"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "card": 25,
-   "filename": "videos/A9.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/A9.mp4",
-   "description": "O aviso de \"não seguro\" aparece quando o site não tem HTTPS, o cadeado. Muitas hospedagens incluem o certificado sem custo extra. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=A9"
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "card": 26,
-   "filename": "videos/B9.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/B9.mp4",
-   "description": "Tráfego pago é aluguel: parou de pagar, acabou. Site, ficha do Google, avaliações e conteúdo são o que fica. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=B9"
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "card": 27,
-   "filename": "videos/D4.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/D4.mp4",
-   "description": "A IA usa muitas vezes as avaliações da ficha do Google para falar de um negócio. Oferecer algo em troca da avaliação é contra as regras do Google. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=D4"
-   }
-  },
-  {
-   "date": "2026-12-24",
-   "card": 28,
-   "filename": "videos/A10.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/A10.mp4",
-   "description": "O domínio do site precisa estar no nome de quem é dono do negócio, com o acesso guardado com essa pessoa. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=A10"
-   }
-  },
-  {
-   "date": "2026-12-26",
-   "card": 29,
-   "filename": "videos/B10.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/B10.mp4",
-   "description": "Anúncio com afirmação enganosa ou não comprovável viola as regras das plataformas e pode restringir a conta. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=B10"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "card": 30,
-   "filename": "videos/D5.mp4",
-   "media_format": "VIDEO",
-   "media_path": "videos/D5.mp4",
-   "description": "Nome, telefone e endereço ou região escritos do mesmo jeito em todo lugar ajudam o Google e a IA a confiar na informação. Faça o diagnóstico de visibilidade gratuito.",
-   "cta": {
-    "actionType": "LEARN_MORE",
-    "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=D5"
-   }
-  }
- ]
+  "cliente": "axel",
+  "nome": "Axel SEO",
+  "mes": "2026-12",
+  "github_username": "axelseo",
+  "repo": "axel-gbp-media",
+  "language": "pt-BR",
+  "account_id": "accounts/108666439194634918108",
+  "location_id": "locations/6201528094579927400",
+  "data_inicio": "2026-12-01",
+  "data_fim": "2026-12-30",
+  "posts": [
+    {
+      "date": "2026-12-01",
+      "card": 18,
+      "filename": "videos/D1.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/D1.mp4",
+      "description": "As IAs que buscam na internet montam a resposta com o que encontram escrito sobre o negócio: site, ficha, avaliações, notícias. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=D1"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "card": 41,
+      "filename": "V10.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/V10.mp4",
+      "description": "Aceita cartão. Acessível. Atende em português. Esses selinhos são promessas. O cliente lê os atributos da sua ficha do Google, acredita e vai até você. Se for verdade, chega confiante; se não for, descobre na porta e vai embora. Marque só o que é verdade, e marque tudo o que é verdade. Para quem atende brasileiros aqui na Flórida, o \"atende em português\" pesa. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=V10"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "card": 19,
+      "filename": "videos/A7.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/A7.mp4",
+      "description": "Nome, endereço ou região e telefone precisam aparecer do mesmo jeito no site e na ficha do Google. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=A7"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "card": 20,
+      "filename": "videos/B7.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/B7.mp4",
+      "description": "Anúncio local precisa ter a região definida igual no anúncio, no site e na ficha do Google. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=B7"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "card": 42,
+      "filename": "V11.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/V11.mp4",
+      "description": "Site lindo, cheio de fotos das obras, e o telefone não toca? Imagine uma casa com acabamento impecável, mas sem número no lote, sem alvará e fora do cadastro da cidade. O GPS não acha, o cliente não chega. O seu site é essa casa, e o SEO técnico é o alvará, o número e a rua de acesso. É trabalho de fundação: ninguém vê, mas segura a obra, e o concreto precisa de tempo para curar. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=V11"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "card": 21,
+      "filename": "videos/D2.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/D2.mp4",
+      "description": "Não existe truque para aparecer na resposta da IA do Google. Valem as mesmas boas práticas de sempre, segundo o próprio Google. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=D2"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "card": 43,
+      "filename": "V09.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/V09.mp4",
+      "description": "Cadê os clientes que compraram de você no ano passado? Se a resposta é um caderninho, cuidado: criança risca, café derrama, a agenda some, e junto vão o nome, o telefone e o que cada um comprou. Quem já comprou é a venda mais fácil, só precisa de um lembrete. Todo cliente novo entra numa lista, e um site bem feito já manda o contato direto para ela. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=V09"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "card": 22,
+      "filename": "videos/A8.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/A8.mp4",
+      "description": "Uma página para cada serviço principal ajuda a pessoa a decidir e deixa claro o que você faz. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=A8"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "card": 23,
+      "filename": "videos/B8.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/B8.mp4",
+      "description": "Sem medir de onde vem o cliente, toda decisão sobre anúncio vira chute. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=B8"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "card": 44,
+      "filename": "K2.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/K2.mp4",
+      "description": "Ficha do Google mostrando 30 ligações? Calma: não são 30 clientes. No painel do Perfil da Empresa (o antigo Google Meu Negócio), \"ligações\" são cliques no botão de ligar. Não são ligações atendidas, e muito menos vendas. Quando a linha sobe, mais gente se interessou. Para saber se vendeu mais, compare com o seu caixa. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=K2"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "card": 24,
+      "filename": "videos/D3.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/D3.mp4",
+      "description": "A IA e o cliente entendem frases claras, o que você faz, onde e como funciona, não frase bonita e vaga. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=D3"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "card": 45,
+      "filename": "ba68f9e555fefafa598f9f2c",
+      "media_format": "VIDEO",
+      "media_path": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_oNGz6s7tZk15tF1QOZLE/ba68f9e555fefafa598f9f2c",
+      "description": "Você fez um site lindo e, três meses depois, vem a pergunta: cadê os clientes? Pensa numa obra. O arquiteto desenha a casa: é o design. O engenheiro faz ela ficar em pé: é o código. E, no fim, a casa precisa do certificado de ocupação, o Certificate of Occupancy daqui (no Brasil, o habite-se). Sem ele, a casa pode estar linda e ninguém pode entrar. No site, esse certificado é o SEO técnico: o Google consegue entrar. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=V13"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "card": 25,
+      "filename": "videos/A9.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/A9.mp4",
+      "description": "O aviso de \"não seguro\" aparece quando o site não tem HTTPS, o cadeado. Muitas hospedagens incluem o certificado sem custo extra. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=A9"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "card": 26,
+      "filename": "videos/B9.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/B9.mp4",
+      "description": "Tráfego pago é aluguel: parou de pagar, acabou. Site, ficha do Google, avaliações e conteúdo são o que fica. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=B9"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "card": 46,
+      "filename": "K3.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/K3.mp4",
+      "description": "Vai criar a ficha do Google da sua empresa? Faça isso antes. Na nossa prática com clientes, ficha nova de um negócio que não aparece em nenhum outro lugar da internet, sem site, sem Instagram, sem cadastro em diretório, cai mais em análise e demora mais para ser aprovada. Monte primeiro as páginas nas redes e os cadastros nos diretórios do seu ramo, todos com o mesmo nome, endereço e telefone. [MÉTODO AXEL] Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=K3"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "card": 27,
+      "filename": "videos/D4.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/D4.mp4",
+      "description": "A IA usa muitas vezes as avaliações da ficha do Google para falar de um negócio. Oferecer algo em troca da avaliação é contra as regras do Google. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=D4"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "card": 47,
+      "filename": "5c57bfe82e03de7727e24043",
+      "media_format": "VIDEO",
+      "media_path": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_oNGz6s7tZk15tF1QOZLE/5c57bfe82e03de7727e24043",
+      "description": "Sua empresa faz piscinas lindas e ninguém pede orçamento pelo site? Olha uma piscina em corte: em cima, a água azul. É o que o cliente vê, e é a parte pequena. Embaixo fica o que segura tudo: estrutura, bomba, filtro e tubulação. Sem isso, a água mais bonita fica verde em poucos dias. O seu site é igual: as fotos são a água. Embaixo fica o SEO técnico, uma página para cada tipo de piscina e para cada cidade que você. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=V14"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "card": 28,
+      "filename": "videos/A10.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/A10.mp4",
+      "description": "O domínio do site precisa estar no nome de quem é dono do negócio, com o acesso guardado com essa pessoa. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=A10"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "card": 29,
+      "filename": "videos/B10.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/B10.mp4",
+      "description": "Anúncio com afirmação enganosa ou não comprovável viola as regras das plataformas e pode restringir a conta. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=B10"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "card": 48,
+      "filename": "K4.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/K4.mp4",
+      "description": "Vídeo de verificação da ficha do Google: o que ele precisa mostrar, e o erro que faz o vídeo voltar. O vídeo é gravado na hora, pelo celular, de dentro do Perfil da Empresa. Uma gravação só, sem edição, com pelo menos 30 segundos. Ele precisa mostrar onde o negócio fica, o negócio com o nome à vista e que é você quem cuida dele: placa da rua, fachada ou ferramentas, você trabalhando, um documento com o nome do. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=K4"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "card": 30,
+      "filename": "videos/D5.mp4",
+      "media_format": "VIDEO",
+      "media_path": "videos/D5.mp4",
+      "description": "Nome, telefone e endereço ou região escritos do mesmo jeito em todo lugar ajudam o Google e a IA a confiar na informação. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=D5"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "card": 49,
+      "filename": "8d2f54aa41887ecadfc37dd7",
+      "media_format": "VIDEO",
+      "media_path": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_oNGz6s7tZk15tF1QOZLE/8d2f54aa41887ecadfc37dd7",
+      "description": "Sua clínica tem um site bonito, cheio de sorrisos perfeitos, e paciente novo não chega pelo Google? Olha um implante no raio-X: o que o paciente vê é a coroa. Mas o que segura o dente fica embaixo da gengiva: o pino, preso no osso. Sem o pino, a coroa não para em pé. No site, a coroa é o design, e o pino é o SEO técnico: uma página para cada tratamento e o Google sabendo onde fica a sua clínica. Ninguém vê o pino. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=V15"
+      }
+    }
+  ]
 }
