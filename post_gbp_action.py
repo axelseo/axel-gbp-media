@@ -88,7 +88,11 @@ image_url = (
 # Post com video (opcional): "media_format": "VIDEO" e "media_path" relativo a pasta do cliente
 media_format = post.get('media_format', 'PHOTO')
 if post.get('media_path'):
-    image_url = f"https://raw.githubusercontent.com/{github_username}/{repo}/main/{CLIENTE}/{post['media_path']}"
+    if post['media_path'].startswith('http'):
+        # URL publica pronta (ex.: axelseo.github.io/axel-midia/v/K6.mp4), sem duplicar o video no repo
+        image_url = post['media_path']
+    else:
+        image_url = f"https://raw.githubusercontent.com/{github_username}/{repo}/main/{CLIENTE}/{post['media_path']}"
 print(f"Imagem URL: {image_url}")
 
 # ── Obter access token via refresh token ─────────────────────────────────────
@@ -217,9 +221,28 @@ else:
 print(f"\nPostando em {len(targets)} localizacao(oes)...")
 print(f"  Account: {account_id}")
 
+def ja_postado(token, account_id, lid, summary):
+    # 27/11/2026: o cron do GitHub atrasou e rodou depois da meia-noite, postando o card
+    # do dia seguinte duas vezes (C5 em 24/11). Se o mesmo texto ja esta entre os ultimos
+    # posts da ficha, nao posta de novo.
+    url = f'https://mybusiness.googleapis.com/v4/{account_id}/{lid}/localPosts?pageSize=10'
+    req = urllib.request.Request(url)
+    req.add_header('Authorization', f'Bearer {token}')
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            data = json.loads(resp.read())
+    except Exception as e:
+        print(f"  (nao consegui conferir posts anteriores: {e})")
+        return False
+    return any((p.get('summary') or '').strip() == summary.strip() for p in data.get('localPosts', []))
+
 resultados = []
 for i, lid in enumerate(targets, 1):
     print(f"\n[{i}/{len(targets)}] Location: {lid}")
+    if ja_postado(token, account_id, lid, post['description']):
+        print("  Ja existe post com este texto na ficha: nao posta de novo.")
+        resultados.append({'location': lid, 'post_name': '(ja postado)', 'state': 'PULADO'})
+        continue
     cta = post.get('cta') or cta_default
     if cta:
         print(f"  CTA: {cta.get('actionType')} -> {cta.get('url','(sem url)')}")
