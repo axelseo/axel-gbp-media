@@ -1,0 +1,74 @@
+{
+  "cliente": "axel",
+  "nome": "Axel SEO",
+  "mes": "2027-01",
+  "github_username": "axelseo",
+  "repo": "axel-gbp-media",
+  "language": "pt-BR",
+  "account_id": "accounts/108666439194634918108",
+  "location_id": "locations/6201528094579927400",
+  "data_inicio": "2027-01-03",
+  "data_fim": "2027-01-31",
+  "posts": [
+    {
+      "date": "2027-01-03",
+      "card": 41,
+      "filename": "K6.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/K6.mp4",
+      "description": "Ficha do Google exige LLC? Não exige, mesmo que muita gente ache que precisa. O que o Google pede é outra coisa: contato pessoal com o cliente. Ou o cliente vai até você, ou você vai até o cliente. Faxina, reforma, beleza, manutenção: quem atende pessoalmente pode ter ficha. Quem vende só pela internet, sem atender ninguém pessoalmente, não pode. E quem trabalha por conta própria, no próprio nome, também pode. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=K6"
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "card": 42,
+      "filename": "K7.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/K7.mp4",
+      "description": "Ficha do Google com botão de WhatsApp? A pessoa toca e cai direto na conversa, sem decorar número. Com a ficha verificada, vá em Edit profile (editar perfil), Contact (contato), Chat, e escolha WhatsApp. O campo pede o link no formato wa.me/1 seguido do código de área e do seu número, tudo junto, sem espaço e sem traço. Teste o link no celular antes de salvar, e não cadastre WhatsApp e mensagem de texto juntos: se. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=K7"
+      }
+    },
+    {
+      "date": "2027-01-17",
+      "card": 43,
+      "filename": "K8.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/K8.mp4",
+      "description": "Ficha do Google: o painel não mostra quem fechou com você pelo WhatsApp. Uma pergunta mostra. Quando alguém novo chamar no WhatsApp, pergunte: como você me achou? Se a pessoa disser \"pelo Google\", marque a conversa com uma etiqueta Google no WhatsApp Business. No fim do mês, você conta, e finalmente sabe quantos clientes chegaram pelo Google. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=K8"
+      }
+    },
+    {
+      "date": "2027-01-24",
+      "card": 44,
+      "filename": "K9.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/K9.mp4",
+      "description": "Ficha do Google com descrição começando com \"o melhor da cidade\"? Isso não diz nada ao cliente. Todo mundo é o melhor da cidade. O cliente quer saber outra coisa: o que você faz, onde e desde quando. Exemplo: \"reforma de cozinha em Orlando desde 2015\". E uma regra: na descrição não pode link, nem o do WhatsApp. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=K9"
+      }
+    },
+    {
+      "date": "2027-01-31",
+      "card": 45,
+      "filename": "K10.mp4",
+      "media_format": "VIDEO",
+      "media_path": "https://axelseo.github.io/axel-midia/v/K10.mp4",
+      "description": "Ficha do Google no nome de quem fez o site? Se essa pessoa sumir, você perde o controle. O certo é a ficha estar no seu nome, como proprietário principal, porque o negócio é seu. Quem ajuda entra com acesso de administrador. Vá lá agora conferir quem é o proprietário principal da sua ficha. Faça o diagnóstico de visibilidade gratuito.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://axelseo.com/pt/visivel/?o=gbp&utm_source=gbp&utm_medium=organic&utm_campaign=post&utm_content=K10"
+      }
+    }
+  ]
+}
