@@ -106,16 +106,6 @@
       }
     },
     {
-      "date": "2026-11-28",
-      "card": "INV01",
-      "filename": "INV01.jpg",
-      "description": "Too cold to haul laundry down the block this winter? Neptune Laundry picks it up at your door and brings it back washed, dried and folded. You don't need to be home and you don't need to sort. Just leave the bag out.\n\nOur pickup and delivery service runs from 489 Saratoga Street in East Boston, MA, and covers 14 cities and towns around Boston, including Revere, Chelsea, Winthrop, Everett, Malden and Lynn. Family-owned since 1999, we wash every order ourselves, in our own stores.\n\nWould a warm evening at home beat a cold walk with a heavy bag? Tap Book to schedule your first pickup, and use code FIRST20 for $20 off.",
-      "cta": {
-        "actionType": "BOOK",
-        "url": "https://app.trycents.com/order/business/OGoy/home?utm_source=gbp&utm_medium=post&utm_campaign=neptune-lynn-2026-11&utm_content=card-1"
-      }
-    },
-    {
       "date": "2026-11-30",
       "card": "INV02",
       "filename": "INV02.jpg",
@@ -126,5 +116,5 @@
       }
     }
   ],
-  "nota": "O post de 02/11 (CARD28, card de reserva) foi publicado a mao as 00h55 EST e a entrada foi removida para o cron nao repetir."
+  "nota": "Post de 28/11 (INV01) publicado a mao as 10h50 EST nas 5 lojas; entrada removida para o cron nao repetir."
 }
