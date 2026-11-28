@@ -2,7 +2,7 @@ name: Post GBP Daily - Adriana's PMU
 
 on:
   schedule:
-    - cron: '0 13 * * *'   # 9:00 AM EDT
+    - cron: '0 9 * * *'    # 9h UTC; fila ~9-10h -> publica ~13h-15h EST (horario comercial NY)
   workflow_dispatch:
     inputs:
       date_override:

@@ -3,7 +3,7 @@ name: Post GBP Daily - Cristiane Barreto
 on:
   # 9:00 AM ET. 13:00 UTC = 9h EDT (verao). Trocar para 14 em nov.
   schedule:
-    - cron: '0 13 * * *'
+    - cron: '0 9 * * *'    # 9h UTC; fila ~9-10h -> publica ~13h-15h EST (horario comercial NY)
   workflow_dispatch:
     inputs:
       date_override:
