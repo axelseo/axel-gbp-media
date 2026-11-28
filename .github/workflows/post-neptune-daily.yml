@@ -19,8 +19,8 @@ name: Post GBP Daily - Neptune Laundromat
 
 on:
   schedule:
-    - cron: '0 9 * * *'    # 9h UTC = 4h EST. A fila do GitHub atrasa 3h a 6h,
-                           # entao a publicacao cai por volta de 7h-10h EST.
+    - cron: '0 13 * * *'   # 13h UTC = 8h EST. A fila do GitHub atrasa 3h a 6h,
+                           # entao a publicacao cai em horario comercial de NY (11h-14h EST).
   workflow_dispatch:
     inputs:
       date_override:
