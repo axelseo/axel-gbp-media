@@ -6,8 +6,8 @@
   "location_id": "locations/13858429171732557048",
   "language": "en-US",
   "data_inicio": "2026-12-02",
-  "data_fim": "2026-12-28",
-  "total_posts": 14,
+  "data_fim": "2026-12-30",
+  "total_posts": 15,
   "cadencia": "dia sim, dia nao",
   "origem": "Ciclo inverno 28/11 a 28/12/2026: mesmo post nas 5 fichas (Drive: 03 REDES SOCIAIS/Neptune postagens novembro a dezembro 2026)",
   "cta": {
@@ -153,6 +153,16 @@
       "cta": {
         "actionType": "BOOK",
         "url": "https://app.trycents.com/order/business/OGoy/home?utm_source=gbp&utm_medium=post&utm_campaign=neptune-malden-2026-12&utm_content=card-16"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "card": "JAN01",
+      "filename": "JAN01.jpg",
+      "description": "After the feast, Neptune Laundry washes the tablecloths, cloth napkins, guest sheets and towels the holidays left behind. Put them in any bag, leave it at your door, and they come back washed, dried and folded. Separate washes for whites and colors are free on pickup orders.\n\nOur pickup and delivery service runs from 489 Saratoga Street in East Boston, MA, and covers 14 cities and towns around Boston, including Winthrop, Revere, Chelsea and Everett.\n\nWouldn't it be nice to skip the post-holiday laundry pile? Tap Book to schedule a pickup.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://app.trycents.com/order/business/OGoy/home?utm_source=gbp&utm_medium=post&utm_campaign=neptune-malden-2026-12&utm_content=card-17"
       }
     }
   ]
