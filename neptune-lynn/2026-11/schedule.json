@@ -6,13 +6,13 @@
   "location_id": "locations/11324395197921717004",
   "language": "en-US",
   "data_inicio": "2026-11-01",
-  "data_fim": "2026-11-17",
-  "total_posts": 9,
+  "data_fim": "2026-11-30",
+  "total_posts": 11,
   "cadencia": "dia sim, dia nao",
-  "origem": "conteudo de junho/2026 da propria loja, embaralhado",
+  "origem": "Ciclo inverno 28/11 a 28/12/2026: mesmo post nas 5 fichas (Drive: 03 REDES SOCIAIS/Neptune postagens novembro a dezembro 2026)",
   "cta": {
     "actionType": "BOOK",
-    "url": "https://app.trycents.com/new-order/OW43/home?utm_source=gbp&utm_medium=post&utm_campaign=2026-10-lynn"
+    "url": "https://app.trycents.com/order/business/OGoy/home?utm_source=gbp&utm_medium=post&utm_campaign=neptune-lynn-2026-11"
   },
   "posts": [
     {
@@ -103,6 +103,26 @@
       "cta": {
         "actionType": "BOOK",
         "url": "https://app.trycents.com/new-order/OW43/home?utm_source=gbp&utm_medium=post&utm_campaign=2026-10-lynn&utm_content=card-27"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "card": "INV01",
+      "filename": "INV01.jpg",
+      "description": "Too cold to haul laundry down the block this winter? Neptune Laundry picks it up at your door and brings it back washed, dried and folded. You don't need to be home and you don't need to sort. Just leave the bag out.\n\nOur pickup and delivery service runs from 489 Saratoga Street in East Boston, MA, and covers 14 cities and towns around Boston, including Revere, Chelsea, Winthrop, Everett, Malden and Lynn. Family-owned since 1999, we wash every order ourselves, in our own stores.\n\nWould a warm evening at home beat a cold walk with a heavy bag? Tap Book to schedule your first pickup, and use code FIRST20 for $20 off.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://app.trycents.com/order/business/OGoy/home?utm_source=gbp&utm_medium=post&utm_campaign=neptune-lynn-2026-11&utm_content=card-1"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "card": "INV02",
+      "filename": "INV02.jpg",
+      "description": "New customers get $20 off their first Neptune Laundry pickup order with code FIRST20. Schedule online or in the Neptune Laundry app for iOS and Android, leave your bag at the door, and our team picks it up from 489 Saratoga Street in East Boston, MA.\n\nPickup and delivery is free across 14 cities and towns around Boston, from East Boston and Winthrop to Malden, Medford and Lynn. We weigh your order, wash it, dry it and fold it, and you pay for the actual weight.\n\nIsn't this the season to let someone else carry the load? Tap Book and enter FIRST20.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://app.trycents.com/order/business/OGoy/home?utm_source=gbp&utm_medium=post&utm_campaign=neptune-lynn-2026-11&utm_content=card-2"
       }
     }
   ],
