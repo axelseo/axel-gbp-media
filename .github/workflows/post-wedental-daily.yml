@@ -2,7 +2,7 @@ name: Post GBP Daily - WE Dental
 
 on:
   schedule:
-    - cron: '0 9 * * *'    # 9h UTC; fila ~9-10h -> publica ~13h-15h EST (horario comercial NY)
+    - cron: '0 13 * * *'   # 9:00 AM EDT
   workflow_dispatch:
 
 jobs:
