@@ -320,7 +320,7 @@ Pastas `wedental/2026-12/`, `wedental/2027-01/`.
 - Sempre considere a **estação** e as **datas comemorativas dos EUA** do período do ciclo. Os clientes estão em Massachusetts e New Hampshire: de dezembro a março é **inverno** (frio, neve, dias curtos, aquecimento ligado, festas de fim de ano, Valentine's Day em fevereiro). Use isso como contexto nos títulos, textos e cenas.
 - Exceção de clima: WE Dental fica em Boca Raton, Florida (sol o ano todo); lá use as datas comemorativas, não a neve.
 - Post de data comemorativa sai **antes ou no dia**, nunca depois (ver regra 2.3).
-- Publica-se também em fim de semana e com o estabelecimento fechado.
+- Publica-se também no fim de semana, sempre em horário comercial, com o estabelecimento aberto (10h30 ET serve para todos).
 
 ### 8.1 Fluxo de um ciclo novo (15 posts por mês, dia sim, dia não)
 1. Pergunte ao Daniel: CTA (mudou? promoção?), período, temas do mês. **Nunca assuma o CTA.**
