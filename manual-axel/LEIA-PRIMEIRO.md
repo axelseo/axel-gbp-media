@@ -60,8 +60,10 @@ Princípio do Daniel: **é preferível postar mais do que deixar de postar. O qu
 Hoje a publicação roda no GitHub Actions (cron), que falha assim:
 1. A fila do GitHub atrasa de 10 a 21 horas: posts caem de madrugada em Nova York.
 2. O script usa a data do servidor em UTC: quando o atraso passa da meia-noite UTC, um post não sai e outro sai duas vezes.
-3. Em alguns dias o GitHub não dispara o cron.
+3. Em alguns dias o GitHub não cria run nenhum (confirmado: Neptune em 28/11 e Adriana em um dos dias 28/11 ou 29/11). Um run criado antes do horário do cron daquele dia pertence ao cron do dia anterior, atrasado.
 4. Run "verde" não quer dizer post publicado: o script termina com sucesso quando não acha a entrada do dia.
+
+Auditoria completa dos runs de 18/11 a 02/12/2026 (horário, ficha, data usada, resultado): `manual-axel/auditoria/runs-2026-11-18-a-2026-12-02.txt`. Nesse período: 0 erros de API, 0 tracebacks, todas as perdas explicadas pelos itens 1 a 3.
 
 No seu ambiente, com fuso de Nova York e horário fixo, esses problemas acabam.
 

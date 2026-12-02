@@ -1,0 +1,128 @@
+# Auditoria dos runs de postagem, 18/11 a 02/12/2026
+# Fonte: logs do GitHub Actions (gh run view --log), extraidos em 02/12/2026.
+# Colunas: createdAt do run (UTC) | workflow | job (ficha) | evento | conclusao | data usada pelo script | resultado
+
+2026-11-18T17:53:10Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-18 | sem entrada para a data
+2026-11-18T17:53:10Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-18 | sem entrada para a data
+2026-11-18T17:53:10Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-18 | sem entrada para a data
+2026-11-18T17:53:10Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-18 | sem entrada para a data
+2026-11-18T17:53:10Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-18 | sem entrada para a data
+2026-11-18T17:55:31Z | bestbeyond | post-gbp | schedule | success | 2026-11-18 | sem entrada para a data
+2026-11-18T20:58:31Z | wedental | post-gbp | schedule | success | 2026-11-18 | PUBLICOU card 8 3797867501988476918
+2026-11-18T21:14:44Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-18 | PUBLICOU card 9 4861207851199982431
+2026-11-18T21:14:44Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-18 | PUBLICOU card 9 3444209863600128942
+2026-11-19T18:04:30Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-19 | sem entrada para a data
+2026-11-19T18:04:30Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-19 | sem entrada para a data
+2026-11-19T18:04:30Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-19 | sem entrada para a data
+2026-11-19T18:04:30Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-19 | sem entrada para a data
+2026-11-19T18:04:30Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-19 | sem entrada para a data
+2026-11-19T18:08:28Z | bestbeyond | post-gbp | schedule | success | 2026-11-19 | PUBLICOU card 9 6727374014230899412
+2026-11-19T21:03:59Z | wedental | post-gbp | schedule | success | 2026-11-19 | sem entrada para a data
+2026-11-19T21:16:13Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-19 | sem entrada para a data
+2026-11-19T21:16:13Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-19 | sem entrada para a data
+2026-11-20T17:38:59Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-20 | sem entrada para a data
+2026-11-20T17:38:59Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-20 | sem entrada para a data
+2026-11-20T17:38:59Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-20 | sem entrada para a data
+2026-11-20T17:38:59Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-20 | sem entrada para a data
+2026-11-20T17:38:59Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-20 | sem entrada para a data
+2026-11-20T17:41:08Z | bestbeyond | post-gbp | schedule | success | 2026-11-20 | sem entrada para a data
+2026-11-20T20:50:37Z | wedental | post-gbp | schedule | success | 2026-11-20 | PUBLICOU card 9 6636568358789437764
+2026-11-20T20:58:17Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-20 | PUBLICOU card 10 2319059222452780333
+2026-11-20T20:58:17Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-20 | PUBLICOU card 10 1291777069229695548
+2026-11-21T16:40:04Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-21 | sem entrada para a data
+2026-11-21T16:40:04Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-21 | sem entrada para a data
+2026-11-21T16:40:04Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-21 | sem entrada para a data
+2026-11-21T16:40:04Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-21 | sem entrada para a data
+2026-11-21T16:40:04Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-21 | sem entrada para a data
+2026-11-21T16:42:46Z | bestbeyond | post-gbp | schedule | success | 2026-11-21 | PUBLICOU card 10 2375523895199319461
+2026-11-21T19:52:23Z | wedental | post-gbp | schedule | success | 2026-11-21 | sem entrada para a data
+2026-11-21T19:59:20Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-21 | sem entrada para a data
+2026-11-21T19:59:20Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-21 | sem entrada para a data
+2026-11-22T16:58:22Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-22 | sem entrada para a data
+2026-11-22T16:58:22Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-22 | sem entrada para a data
+2026-11-22T16:58:22Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-22 | sem entrada para a data
+2026-11-22T16:58:22Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-22 | sem entrada para a data
+2026-11-22T16:58:22Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-22 | sem entrada para a data
+2026-11-22T17:01:44Z | bestbeyond | post-gbp | schedule | success | 2026-11-22 | sem entrada para a data
+2026-11-22T20:02:28Z | wedental | post-gbp | schedule | success | 2026-11-22 | PUBLICOU card 10 644640754393589586
+2026-11-22T20:13:40Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-22 | PUBLICOU card 11 3814945379276157506
+2026-11-22T20:13:40Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-22 | PUBLICOU card 11 191355463201927448
+2026-11-23T20:59:41Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-23 | sem entrada para a data
+2026-11-23T20:59:41Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-23 | sem entrada para a data
+2026-11-23T20:59:41Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-23 | sem entrada para a data
+2026-11-23T20:59:41Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-23 | sem entrada para a data
+2026-11-23T20:59:41Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-23 | sem entrada para a data
+2026-11-23T21:08:38Z | bestbeyond | post-gbp | schedule | success | 2026-11-23 | PUBLICOU card 11 6071170112998316852
+2026-11-24T00:28:18Z | wedental | post-gbp | schedule | success | 2026-11-24 | PUBLICOU card 11 8910152063838946057
+2026-11-24T00:40:00Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-24 | PUBLICOU card 12 6939440679798690677
+2026-11-24T00:40:00Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-24 | PUBLICOU card 12 1126331427261695967
+2026-11-24T20:01:53Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-24 | sem entrada para a data
+2026-11-24T20:01:53Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-24 | sem entrada para a data
+2026-11-24T20:01:53Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-24 | sem entrada para a data
+2026-11-24T20:01:53Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-24 | sem entrada para a data
+2026-11-24T20:01:53Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-24 | sem entrada para a data
+2026-11-24T20:04:05Z | bestbeyond | post-gbp | schedule | success | 2026-11-24 | sem entrada para a data
+2026-11-24T22:49:50Z | wedental | post-gbp | schedule | success | 2026-11-24 | PUBLICOU card 11 3030490765964781244
+2026-11-24T22:57:16Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-24 | PUBLICOU card 12 4438492093121931498
+2026-11-24T22:57:16Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-24 | PUBLICOU card 12 7263723645847166045
+2026-11-25T19:01:57Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-25 | sem entrada para a data
+2026-11-25T19:01:57Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-25 | sem entrada para a data
+2026-11-25T19:01:57Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-25 | sem entrada para a data
+2026-11-25T19:01:57Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-25 | sem entrada para a data
+2026-11-25T19:01:57Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-25 | sem entrada para a data
+2026-11-25T19:05:51Z | bestbeyond | post-gbp | schedule | success | 2026-11-25 | PUBLICOU card 12 4078004766653130414
+2026-11-25T22:03:02Z | wedental | post-gbp | schedule | success | 2026-11-25 | sem entrada para a data
+2026-11-25T22:16:54Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-25 | sem entrada para a data
+2026-11-25T22:16:54Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-25 | sem entrada para a data
+2026-11-26T18:53:29Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-26 | sem entrada para a data
+2026-11-26T18:53:29Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-26 | sem entrada para a data
+2026-11-26T18:53:29Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-26 | sem entrada para a data
+2026-11-26T18:53:29Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-26 | sem entrada para a data
+2026-11-26T18:53:29Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-26 | sem entrada para a data
+2026-11-26T18:55:57Z | bestbeyond | post-gbp | schedule | success | 2026-11-26 | sem entrada para a data
+2026-11-26T22:00:29Z | wedental | post-gbp | schedule | success | 2026-11-26 | sem entrada para a data
+2026-11-26T22:11:49Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-26 | PUBLICOU card 13 6572349169777897003
+2026-11-26T22:11:49Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-26 | PUBLICOU card 13 6487495076369929563
+2026-11-27T18:45:14Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-27 | sem entrada para a data
+2026-11-27T18:45:14Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-27 | sem entrada para a data
+2026-11-27T18:45:14Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-27 | sem entrada para a data
+2026-11-27T18:45:14Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-27 | sem entrada para a data
+2026-11-27T18:45:14Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-27 | sem entrada para a data
+2026-11-27T18:48:25Z | bestbeyond | post-gbp | schedule | success | 2026-11-27 | PUBLICOU card 13 4118150456423677099
+2026-11-27T21:43:48Z | wedental | post-gbp | schedule | success | 2026-11-27 | PUBLICOU card 12 6456362466313982996
+2026-11-27T21:51:48Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-27 | sem entrada para a data
+2026-11-27T21:51:48Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-27 | sem entrada para a data
+2026-11-27T23:41:45Z | neptune | neptune-saratoga | workflow_dispatch | success | 2026-11-27 | PUBLICOU card TESTE_A 3077699680290372016
+2026-11-28T15:48:06Z | neptune | neptune-bennington | workflow_dispatch | success | 2026-11-28 | PUBLICOU card INV01 3178458198421967135
+2026-11-28T15:48:06Z | neptune | neptune-lynn | workflow_dispatch | success | 2026-11-28 | PUBLICOU card INV01 8735249185335946445
+2026-11-28T15:48:06Z | neptune | neptune-malden | workflow_dispatch | success | 2026-11-28 | PUBLICOU card INV01 5091111785186413730
+2026-11-28T15:48:06Z | neptune | neptune-revere | workflow_dispatch | success | 2026-11-28 | PUBLICOU card INV01 2906880650948082834
+2026-11-28T15:48:06Z | neptune | neptune-saratoga | workflow_dispatch | success | 2026-11-28 | PUBLICOU card INV01 3318101657646031153
+2026-11-28T17:28:26Z | bestbeyond | post-gbp | schedule | success | 2026-11-28 | sem entrada para a data
+2026-11-29T17:27:47Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-29 | sem entrada para a data
+2026-11-29T17:27:47Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-29 | sem entrada para a data
+2026-11-29T17:27:47Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-29 | sem entrada para a data
+2026-11-29T17:27:47Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-29 | sem entrada para a data
+2026-11-29T17:27:47Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-29 | sem entrada para a data
+2026-11-29T17:37:33Z | bestbeyond | post-gbp | schedule | success | 2026-11-29 | PUBLICOU card 14 1474781198696071850
+2026-11-29T21:07:11Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-11-29 | sem entrada para a data
+2026-11-29T21:07:11Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-11-29 | sem entrada para a data
+2026-11-29T21:10:25Z | wedental | post-gbp | schedule | success | 2026-11-29 | PUBLICOU card 13 4999591536957951400
+2026-11-30T22:02:42Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-11-30 | PUBLICOU card INV02 7147561025668307094
+2026-11-30T22:02:42Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-11-30 | PUBLICOU card INV02 703233599572479005
+2026-11-30T22:02:42Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-11-30 | PUBLICOU card INV02 3625560454086229028
+2026-11-30T22:02:42Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-11-30 | PUBLICOU card INV02 3078148454009348399
+2026-11-30T22:02:42Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-11-30 | PUBLICOU card INV02 3884364287717807630
+2026-11-30T22:18:01Z | bestbeyond | post-gbp | schedule | success | 2026-11-30 | sem entrada para a data
+2026-12-01T03:30:52Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-12-01 | sem entrada para a data
+2026-12-01T03:30:52Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-12-01 | sem entrada para a data
+2026-12-01T03:36:29Z | wedental | post-gbp | schedule | success | 2026-12-01 | PUBLICOU card 14 6122270121084281485
+2026-12-02T06:37:47Z | neptune | post-gbp (neptune-bennington) | schedule | success | 2026-12-02 | PUBLICOU card INV03 8209739481532953570
+2026-12-02T06:37:47Z | neptune | post-gbp (neptune-lynn) | schedule | success | 2026-12-02 | PUBLICOU card INV03 3995114381549082831
+2026-12-02T06:37:47Z | neptune | post-gbp (neptune-malden) | schedule | success | 2026-12-02 | PUBLICOU card INV03 2481996350429140034
+2026-12-02T06:37:47Z | neptune | post-gbp (neptune-revere) | schedule | success | 2026-12-02 | PUBLICOU card INV03 703289767578611612
+2026-12-02T06:37:47Z | neptune | post-gbp (neptune-saratoga) | schedule | success | 2026-12-02 | PUBLICOU card INV03 1466341372235926398
+2026-12-02T06:45:57Z | bestbeyond | post-gbp | schedule | success | 2026-12-02 | sem entrada para a data
+2026-12-02T11:32:32Z | adriana | post-gbp (adriana-salem) | schedule | success | 2026-12-02 | PUBLICOU card 16 2531172085085936028
+2026-12-02T11:32:32Z | adriana | post-gbp (adriana-wilmington) | schedule | success | 2026-12-02 | PUBLICOU card 16 6648191280495304833
+2026-12-02T11:37:11Z | wedental | post-gbp | schedule | success | 2026-12-02 | sem entrada para a data
