@@ -119,7 +119,13 @@ Raiz: Google Drive da conta da agência (`info@axelseo.com`). Se você tiver ace
 | WE Dental | `Meu Drive/CLIENTES Nov2026/We Dental/04 POSTAGENS GBP/` (uma pasta por mês: `2026-07 Julho` ... `2026-09 Setembro`; `Pauta dezembro 2026.md`) | `Outros computadores/Rachel Mac/CLIENTES/we dental/Identidade Visual We Dental/` (fontes Barlow) |
 | Spalenza | `Meu Drive/CLIENTES Nov2026/Spalenza/` | `Spalenza/brand-kit.json` |
 
-Regra de pasta para entregas novas: `<pasta de postagens do cliente>/<Cliente> postagens <mês> a <mês> <ano>/` com `cards/`, `cards.json`, `descricoes.txt`, o plano `.md`, `prompts/`, `assets/` (montador e config) e `amostras/` (folha de contato).
+**Como o Daniel organiza o Drive (regra da casa):**
+- O Drive da empresa tem a pasta de **clientes** (hoje `Meu Drive/CLIENTES Nov2026/`; parte do material antigo ainda está em `Outros computadores/Rachel Mac/CLIENTES/`).
+- **Cada cliente tem a sua pasta.** O material de postagem fica **sempre na pasta do cliente**, nunca numa pasta geral da Axel.
+- Dentro da pasta do cliente há uma subpasta de **postagens**, e dentro dela uma pasta por ciclo: `<Cliente> postagens <período inicial> a <período final>` (um ciclo cobre 1 ou 2 meses).
+- Dentro da pasta do ciclo ficam as **imagens que vão ser postadas** e as **descrições de cada card**: cada imagem e sua descrição formam um conjunto que anda junto. Pode haver também arquivos de memória ou instrução criados pelo Claude que produziu o ciclo (plano `.md`, `cards.json`, mapa, prompts): **leia-os antes de agir**.
+- O fluxo do Daniel: ele diz "a pasta do cliente é tal"; o Claude entra, analisa o que está lá e, a partir disso, monta a automação e os posts.
+- Estrutura padrão de um ciclo novo: `cards/`, `cards.json` (número, data, texto, arquivo), `descricoes.txt`, o plano `.md`, `prompts/`, `assets/` (montador e config) e `amostras/` (folha de contato).
 
 Se você **não** tiver acesso ao Drive, trabalhe só com o repositório (fila e imagens já estão nele) e peça ao Daniel as fotos quando for produzir.
 
@@ -216,8 +222,12 @@ TZ=America/New_York GBP_CLIENTE=neptune-saratoga \
 - O post do dia tem que estar `state: LIVE` e com `media`. `PROCESSING`: consulte de novo depois.
 - `REJECTED`: avise o Daniel na hora. O Google não diz o motivo. Não republique o mesmo texto e imagem.
 
-### 5.4 Relatório diário para o Daniel
-Por ficha: publicado (LIVE com imagem), dia vago sem reposição, reposição publicada, falha (com erro) ou rejeitado. Mais: tamanho da fila de reposição e dias restantes de conteúdo por cliente.
+### 5.4 Avisos e relatório: pelo Telegram
+Os avisos chegam ao Daniel pelo **Telegram**, usando a automação de avisos que já roda na Ratoeira (a mesma que entrega os outros relatórios). Não crie canal novo.
+- **Na hora:** falha de publicação (com o erro), post REJECTED, token inválido, fila de reposição com mais de 3 posts numa ficha.
+- **Aviso de fim de conteúdo:** todo dia, a partir de 14 dias antes do último post de um cliente (seção 10), até o ciclo novo estar no repo.
+- **Resumo:** um resumo curto do que saiu (por ficha: publicado, reposição publicada, dia vago). Comece semanal; o Daniel ainda não definiu se quer diário.
+- Dia sem problema não precisa de mensagem.
 
 ### 5.5 Agendamento
 systemd timer ou cron com `CRON_TZ=America/New_York`, 10h30, todos os dias. Se a máquina reiniciar depois das 10h30, rode ao subir (o passo 3 evita repetir).
@@ -306,6 +316,12 @@ Pastas `wedental/2026-12/`, `wedental/2027-01/`.
 
 ## 8. Como produzir: textos e cards
 
+### 8.0 Sazonalidade e datas comemorativas (vale para todos os clientes)
+- Sempre considere a **estação** e as **datas comemorativas dos EUA** do período do ciclo. Os clientes estão em Massachusetts e New Hampshire: de dezembro a março é **inverno** (frio, neve, dias curtos, aquecimento ligado, festas de fim de ano, Valentine's Day em fevereiro). Use isso como contexto nos títulos, textos e cenas.
+- Exceção de clima: WE Dental fica em Boca Raton, Florida (sol o ano todo); lá use as datas comemorativas, não a neve.
+- Post de data comemorativa sai **antes ou no dia**, nunca depois (ver regra 2.3).
+- Publica-se também em fim de semana e com o estabelecimento fechado.
+
 ### 8.1 Fluxo de um ciclo novo (15 posts por mês, dia sim, dia não)
 1. Pergunte ao Daniel: CTA (mudou? promoção?), período, temas do mês. **Nunca assuma o CTA.**
 2. Descubra de que mês veio o ciclo anterior (reaproveitar exige mês de origem diferente) e liste os posts REJECTED da ficha (`localPosts?pageSize=100`, `state == REJECTED`).
@@ -327,7 +343,8 @@ Guia completo: `manual-axel/skills/gbp-social-content/SKILL.md`. O essencial:
 2. **Corpo com fato concreto** do negócio: o que é, como funciona, por quê. Pelo menos uma frase que funcione sozinha como resposta ("X is Y because Z").
 3. **Nome do negócio + cidade e estado** (uma ou duas vezes) e cidades vizinhas atendidas.
 4. **Uma pergunta retórica** cuja resposta implícita é sim.
-5. **Fechamento com a ação do botão** ("Tap Book to schedule.", "Book your appointment.").
+5. **Contexto da estação ou da data comemorativa** quando couber (seção 8.0).
+6. **Fechamento com a ação do botão** ("Tap Book to schedule.", "Book your appointment.").
 
 **Proibido:** telefone, e-mail, link, endereço de site no meio do texto (exceção: Adriana fecha com "at adrianaspmu.com"), @ de rede social, hashtag, data específica, superlativo sem prova, promessa de resultado, alegação médica, serviço que o cliente não presta, dado numérico não confirmado. Nunca use a palavra h.o.n.e.s.t e derivados (inglês ou português). Sem travessão no meio da frase: use vírgula, ponto ou dois pontos.
 
@@ -402,6 +419,11 @@ O texto é aplicado **por código (Pillow)**, nunca pela IA. Modelo de referênc
 ```
 
 ---
+
+### 8.6 Ferramentas: o que usar e o que está descontinuado
+- **Publicação:** o motor deste repo (`post_gbp_action.py`). Quem publica é sempre a Axel; o cliente às vezes posta por conta própria (ex.: os 4 posts de aniversário da Best Beyond em 12/11/2026 foram do cliente). Não apague nem duplique o que o cliente postou.
+- **Local Falcon** (plataforma paga, já conectada): usada para análise da ficha, de concorrência e de posicionamento (grid de ranking), e para responder reviews. **Também pode publicar posts** (`manageLocalFalconGbpPosts`) se o motor estiver fora do ar ou se for necessário.
+- **Metricool e Publer: DESCONTINUADOS.** A Axel não assina mais. Ignore qualquer menção a `metricool-gbp-scheduler`, `publer-gbp-scheduler` ou ao formato "descricoes.txt no padrão do Metricool" dentro das skills (ex.: `gbp-social-content`): o destino dos textos é o `schedule.json` deste repo.
 
 ## 9. Regras por cliente
 
@@ -481,6 +503,6 @@ Regra: quando faltarem **14 dias** para o último post de um cliente, avise o Da
 - [ ] Fila de reposição inicial carregada (seção 7.3), com o ajuste do texto do Best & Beyond card 15 e a entrada BF descartada.
 - [ ] Agendamento às 10h30 America/New_York, todos os dias.
 - [ ] Verificação LIVE + imagem depois de cada post.
-- [ ] Relatório diário para o Daniel, com dias restantes de conteúdo por cliente.
+- [ ] Avisos no Telegram pela automação que já existe na Ratoeira (falhas e rejeições na hora, fim de conteúdo, resumo semanal).
 - [ ] Depois de 2 a 3 dias sem erro e com OK do Daniel: desativar os workflows de postagem do GitHub.
 - [ ] Planejar com o Daniel os ciclos de janeiro (seção 10).
