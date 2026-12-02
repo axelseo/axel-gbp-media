@@ -1,0 +1,22 @@
+{
+  "cliente": "We Dental",
+  "cor_principal": "#3C4D32",
+  "cor_acento": "#92A67D",
+  "cor_texto": "#FFFFFF",
+  "cor_painel": "#EEF4DD",
+  "cor_titulo": "#3C4D32",
+  "cor_botao": "#647D50",
+  "cor_botao_texto": "#FFFFFF",
+  "cta": "Book Your Appointment",
+  "fonte_titulo": "/Users/danieloliveira/Library/CloudStorage/GoogleDrive-info@axelseo.com/Outros computadores/Rachel Mac/CLIENTES/we dental/Identidade Visual We Dental/fonts/Barlow-ExtraBold.ttf",
+  "site": "https://wedentalbocaraton.com",
+  "assets_dir": "",
+  "saida_dir": "/Users/danieloliveira/Library/CloudStorage/GoogleDrive-info@axelseo.com/Outros computadores/Rachel Mac/CLIENTES/we dental/Postagens GBP JULHO WE dental/IMAGENS PNG JULHO",
+  "_notas": {
+    "cor_principal": "#3C4D32 = cor de titulo da marca (verde escuro). Usada no scrim atras do texto: contraste garantido com o texto branco.",
+    "cor_acento": "#92A67D = verde secundario da marca, palavra-ancora em destaque (pop sobre o scrim escuro).",
+    "cor_texto": "#FFFFFF = branco da marca para o restante do titulo.",
+    "fonte_titulo": "Barlow ExtraBold (familia de titulo da marca; ExtraBold p/ forca de thumbnail sobre foto. Bold disponivel na mesma pasta).",
+    "paleta_marca": "principal #647D50, secundarias #92A67D / #000000 / #FFFFFF, titulo #3C4D32, corpo #2A3522 (Cabin)"
+  }
+}

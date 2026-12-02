@@ -1,0 +1,34 @@
+BEST & BEYOND SPA — MAPA DOS 30 CARDS — 03/11 a 31/12/2026 — dia sim, dia nao
+Formato 1200x900 (4:3). Titulo em Playfair Display, apoio em Inter, cores do manual.
+
+CARD    DATA    PILAR      TITULO                             IMAGEM
+CARD01  03/11   HEAD SPA   An Hour For Your Scalp             foto real do site: headspa1
+CARD02  05/11   6 ANOS     Six Years In Woburn                foto real do site: fundadoras
+CARD03  07/11   CASAL      Two People, One Hour               foto real do site: casal-servico
+CARD04  09/11   GIFT CARD  A Gift Nobody Has To Guess         gerada no padrao da marca: p4
+CARD05  11/11   GRUPO      Bring The Whole Group              gerada no padrao da marca: p5
+CARD06  13/11   HEAD SPA   It Is Not A Hair Wash              gerada no padrao da marca: headspa_ai2
+CARD07  15/11   6 ANOS     The Owners Are In The Room         foto real do site: davilla
+CARD08  17/11   SERVICO    Brighter Skin, One Session         foto real do site: dermaplaning
+CARD09  19/11   CASAL      Facial And Deep Tissue, Together   foto real do site: casal-massagem
+CARD10  21/11   GIFT CARD  Your Spafinder Card Works Here     gerada no padrao da marca: gc2
+CARD11  23/11   SAZONAL    Go Before The Week Starts          foto real do site: cosmetologia
+CARD12  25/11   GRUPO      Friendsgiving, Nobody Cooks        gerada no padrao da marca: grupo2
+CARD13  27/11   HEAD SPA   A Gift They Talk About             gerada no padrao da marca: headspa_ai
+CARD14  29/11   6 ANOS     The Team Has Names                 foto real do site: equipe
+CARD15  01/12   GIFT CARD  One Present, No Guessing           gerada no padrao da marca: gc3
+CARD16  03/12   CASAL      The Together Glow Plan             foto real do site: casal-servico2
+CARD17  05/12   SERVICO    Recovery Is Part Of It             gerada no padrao da marca: posop_ai
+CARD18  07/12   GIFT CARD  Sent Tonight, Used Whenever        gerada no padrao da marca: gc4
+CARD19  09/12   HEAD SPA   It Ends At The Shoulders           foto real do site: headspa1
+CARD20  11/12   GRUPO      A Birthday That Is Not A Dinner    gerada no padrao da marca: grupo3
+CARD21  13/12   SAZONAL    Blame The Heating, Not Winter      foto real do site: facial2
+CARD22  15/12   GIFT CARD  For The One Who Needs Nothing      gerada no padrao da marca: gc2 (espelhada)
+CARD23  17/12   CASAL      One Hour That Is Only Yours        gerada no padrao da marca: casal_ai
+CARD24  19/12   SERVICO    The Skin You Never Reach           foto real do site: relaxante
+CARD25  21/12   HEAD SPA   One Hour Nobody Can Reach You      gerada no padrao da marca: headspa_ai3
+CARD26  23/12   GIFT CARD  Still On Time For Christmas        gerada no padrao da marca: gc3 (espelhada)
+CARD27  25/12   SAZONAL    Thank You For Six Years            gerada no padrao da marca: natal
+CARD28  27/12   GRUPO      The One Week Everyone Is Free      gerada no padrao da marca: grupo2 (espelhada)
+CARD29  29/12   SERVICO    A First Visit, Usually A Gift      foto real do site: terapeutica
+CARD30  31/12   CASAL      End The Year Unwound               gerada no padrao da marca: casal_ai (espelhada)

@@ -1,0 +1,19 @@
+{
+  "cliente": "Nome da Empresa",
+  "cor_principal": "#1F2E35",
+  "cor_acento": "#C9A25C",
+  "cor_texto": "#F5F3EE",
+  "fonte_titulo": "/caminho/absoluto/para/Fonte-Bold.ttf",
+  "site": "https://exemplo.com",
+  "assets_dir": "",
+  "saida_dir": "/caminho/absoluto/para/Postagens do mes/cards",
+  "_notas": {
+    "cor_principal": "cor escura da marca — usada no scrim atras do texto",
+    "cor_acento": "palavra-ancora em destaque no titulo",
+    "cor_texto": "off-white para o restante do titulo",
+    "fonte_titulo": ".ttf da marca (ideal Black/Bold). Se nao tiver, usar Poppins-Black",
+    "site": "opcional — extrair paleta dele se faltar manual de marca",
+    "assets_dir": "opcional — pasta com FOTOS REAIS do cliente (carros, equipe, ambientes, obras, produtos) p/ usar como referencia nos cards",
+    "saida_dir": "onde salvar os cards finais (1200x900). _raw/ fica na pasta irma"
+  }
+}

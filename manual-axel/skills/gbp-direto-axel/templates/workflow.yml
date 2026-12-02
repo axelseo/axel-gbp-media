@@ -1,0 +1,62 @@
+# Template de workflow. Salvar como .github/workflows/post-<SLUG>-daily.yml
+#
+# Trocar:
+#   <CLIENTE>         nome legivel        ex: Best Beyond Spa
+#   <SLUG>            pasta no repo       ex: bestbeyond
+#   <SECRET_SUFIXO>   MAIUSCULO sem hifen ex: BESTBEYOND
+#
+# Cliente com UMA loja, ou varias lojas com o MESMO post:
+#   deixe um item so na matriz e use location_id / location_ids no schedule.json
+#
+# Cliente com lojas de conteudo DIFERENTE:
+#   um item por loja na matriz, cada um com sua pasta e seu schedule.json
+
+name: Post GBP Daily - <CLIENTE>
+
+on:
+  schedule:
+    # 13h UTC = 9h EDT (verao) / 8h EST (inverno).
+    # O GitHub atrasa cron em horario de pico; 5-20 min e normal.
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+    inputs:
+      date_override:
+        description: 'Postar como se fosse esta data (YYYY-MM-DD). Vazio = hoje.'
+        required: false
+        default: ''
+      loja:
+        description: 'Qual loja postar'
+        required: false
+        default: 'ambas'
+        type: choice
+        options:
+          - ambas
+          - <SLUG>
+          # - <SLUG>-loja2
+
+jobs:
+  post-gbp:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false        # uma loja falhar nao impede a outra de postar
+      matrix:
+        cliente:
+          - <SLUG>
+          # - <SLUG>-loja2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Post to GBP - ${{ matrix.cliente }}
+        if: >-
+          github.event_name == 'schedule' ||
+          github.event.inputs.loja == 'ambas' ||
+          github.event.inputs.loja == matrix.cliente
+        env:
+          GBP_REFRESH_TOKEN: ${{ secrets.GBP_REFRESH_TOKEN_<SECRET_SUFIXO> }}
+          GBP_CLIENT_ID:     ${{ secrets.GBP_CLIENT_ID }}
+          GBP_CLIENT_SECRET: ${{ secrets.GBP_CLIENT_SECRET }}
+          GBP_CLIENTE:       ${{ matrix.cliente }}
+          DATE_OVERRIDE:     ${{ github.event.inputs.date_override }}
+        run: python post_gbp_action.py

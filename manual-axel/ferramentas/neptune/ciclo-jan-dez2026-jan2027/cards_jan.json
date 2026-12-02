@@ -1,0 +1,299 @@
+{
+ "J01": {
+  "src": "j01",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "After The Feast,",
+   "We Wash"
+  ],
+  "accent": "feast",
+  "side": "left",
+  "logo": "left",
+  "maxw": 520,
+  "ytop": 150
+ },
+ "J02": {
+  "src": "j02",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "New Year,",
+   "Less",
+   "Laundry"
+  ],
+  "accent": "less",
+  "side": "left",
+  "logo": "left",
+  "maxw": 380,
+  "ytop": 170
+ },
+ "J03": {
+  "src": "r03",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Bulky Winter",
+   "Loads Welcome"
+  ],
+  "accent": "winter",
+  "side": "left",
+  "logo": "left",
+  "maxw": 560,
+  "ytop": 150
+ },
+ "J04": {
+  "src": "j04",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Sweater",
+   "Weather,",
+   "Handled"
+  ],
+  "accent": "weather",
+  "side": "right",
+  "logo": "right",
+  "maxw": 380,
+  "ytop": 170
+ },
+ "J05": {
+  "src": "r05",
+  "crop": [
+   0,
+   0.18,
+   1,
+   0.7425
+  ],
+  "blur": [],
+  "lines": [
+   "Bag Out,",
+   "Feet Up"
+  ],
+  "accent": "feet",
+  "side": "right",
+  "logo": "right",
+  "maxw": 300,
+  "ytop": 180
+ },
+ "J06": {
+  "src": "j06",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Storm Outside,",
+   "Laundry Handled"
+  ],
+  "accent": "laundry",
+  "side": "left",
+  "logo": "left",
+  "maxw": 560,
+  "ytop": 150
+ },
+ "J07": {
+  "src": "r07",
+  "crop": [
+   0.0,
+   0,
+   0.781,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Family Owned",
+   "Since 1999"
+  ],
+  "accent": "since",
+  "side": "left",
+  "logo": "left",
+  "maxw": 520,
+  "ytop": 150
+ },
+ "J08": {
+  "src": "j08",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Schedule",
+   "From Your",
+   "Couch"
+  ],
+  "accent": "couch",
+  "side": "left",
+  "logo": "left",
+  "maxw": 380,
+  "ytop": 170
+ },
+ "J09": {
+  "src": "r09",
+  "crop": [
+   0,
+   0.2,
+   1,
+   0.7625
+  ],
+  "blur": [
+   [
+    0,
+    0.2,
+    0.25,
+    0.5
+   ]
+  ],
+  "lines": [
+   "Every Other",
+   "Week, Done"
+  ],
+  "accent": "other",
+  "side": "left",
+  "logo": "left",
+  "maxw": 440,
+  "ytop": 150
+ },
+ "J10": {
+  "src": "j10",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Snow Gear?",
+   "Covered"
+  ],
+  "accent": "gear",
+  "side": "right",
+  "logo": "right",
+  "maxw": 420,
+  "ytop": 160
+ },
+ "J11": {
+  "src": "r11",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Five Stores,",
+   "One Team"
+  ],
+  "accent": "one",
+  "side": "right",
+  "logo": "right",
+  "maxw": 440,
+  "ytop": 150
+ },
+ "J12": {
+  "src": "j12",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Fresh Sheets,",
+   "Cold Mornings"
+  ],
+  "accent": "cold",
+  "side": "left",
+  "logo": "left",
+  "maxw": 520,
+  "ytop": 150
+ },
+ "J13": {
+  "src": "r13",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Free And Clear",
+   "Detergent"
+  ],
+  "accent": "clear",
+  "side": "left",
+  "logo": "left",
+  "maxw": 540,
+  "ytop": 150
+ },
+ "J14": {
+  "src": "j14",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Your",
+   "Neighborhood",
+   "Laundry Team"
+  ],
+  "accent": "neighborhood",
+  "side": "right",
+  "logo": "right",
+  "maxw": 460,
+  "ytop": 160
+ },
+ "J15": {
+  "src": "r15",
+  "crop": [
+   0.2,
+   0,
+   0.7636,
+   0.75
+  ],
+  "blur": [],
+  "lines": [
+   "New",
+   "Here?",
+   "Save $20"
+  ],
+  "accent": "save $20",
+  "side": "left",
+  "logo": "left",
+  "maxw": 300,
+  "ytop": 170
+ }
+}

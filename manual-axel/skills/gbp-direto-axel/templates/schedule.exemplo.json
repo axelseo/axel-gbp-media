@@ -1,0 +1,49 @@
+{
+  "_comentario": "Exemplo comentado. O arquivo real NAO deve ter campos com _ inicial. Caminho no repo: <slug>/<YYYY-MM>/schedule.json",
+
+  "nome": "Nome legivel do cliente e da loja",
+  "github_username": "axelseo",
+  "repo": "axel-gbp-media",
+
+  "account_id": "accounts/000000000000000000",
+  "location_id": "locations/000000000000000000",
+  "_location_ids": ["locations/111...", "locations/222..."],
+  "_nota_lojas": "Use location_id para uma loja. Use location_ids (lista) SO quando varias lojas recebem exatamente o mesmo post. Se o texto muda por cidade, crie um slug por loja.",
+
+  "language": "en-US",
+  "data_inicio": "2026-09-01",
+  "data_fim": "2026-09-30",
+  "total_posts": 2,
+
+  "cta": {
+    "actionType": "BOOK",
+    "url": "https://exemplo.com/agendar?utm_source=gbp&utm_medium=post&utm_campaign=cliente-2026-09"
+  },
+  "_nota_cta": "actionType: BOOK, ORDER, SHOP, LEARN_MORE, SIGN_UP ou CALL. CALL nao usa url. Sem cta em lugar nenhum, o script cai em CALL e ignora qualquer link.",
+
+  "posts": [
+    {
+      "date": "2026-09-01",
+      "card": 1,
+      "filename": "CARD01.png",
+      "description": "Texto do post. Ate 1500 caracteres. Emoji funciona.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://exemplo.com/agendar?utm_source=gbp&utm_medium=post&utm_campaign=cliente-2026-09&utm_content=card-1"
+      }
+    },
+    {
+      "date": "2026-09-02",
+      "card": 2,
+      "filename": "CARD02.png",
+      "description": "Post sem cta proprio: herda o cta do topo do arquivo."
+    }
+  ],
+
+  "_regras": [
+    "date e a chave de busca. Data duplicada = o segundo post nunca sai.",
+    "filename sem espaco e sem acento: o script nao faz URL-encode.",
+    "o arquivo de imagem tem que estar na mesma pasta do schedule.json.",
+    "cta dentro do post sobrescreve o cta do topo."
+  ]
+}

@@ -1,0 +1,346 @@
+{
+ "01": {
+  "src": "s038",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Too Cold",
+   "To Haul",
+   "Laundry?"
+  ],
+  "accent": "cold",
+  "side": "right",
+  "logo": "right",
+  "maxw": 255,
+  "ytop": 190
+ },
+ "02": {
+  "src": "s010",
+  "crop": [
+   0.0667,
+   0,
+   0.662,
+   0.8015
+  ],
+  "blur": [],
+  "lines": [
+   "$20 Off",
+   "Your First",
+   "Pickup"
+  ],
+  "accent": "$20 off",
+  "side": "left",
+  "logo": "left",
+  "maxw": 400,
+  "ytop": 170
+ },
+ "03": {
+  "src": "b4435",
+  "crop": [
+   0,
+   0.16,
+   1,
+   0.7225
+  ],
+  "blur": [],
+  "lines": [
+   "One Bag,",
+   "Zero",
+   "Sorting"
+  ],
+  "accent": "zero",
+  "side": "left",
+  "logo": "left",
+  "maxw": 255,
+  "ytop": 170
+ },
+ "04": {
+  "src": "s013",
+  "crop": [
+   0,
+   0,
+   0.748,
+   1
+  ],
+  "blur": [
+   [
+    0,
+    0,
+    0.08,
+    0.16
+   ]
+  ],
+  "lines": [
+   "More Cozy",
+   "Hours",
+   "At Home"
+  ],
+  "accent": "cozy",
+  "side": "left",
+  "logo": "left",
+  "maxw": 330,
+  "ytop": 170
+ },
+ "06": {
+  "src": "s003",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Washed In",
+   "Our Own",
+   "Stores"
+  ],
+  "accent": "own",
+  "side": "left",
+  "logo": "left",
+  "maxw": 420,
+  "ytop": 170
+ },
+ "07": {
+  "src": "s035",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [
+   [
+    0.15,
+    0.17,
+    0.24,
+    0.27
+   ]
+  ],
+  "lines": [
+   "No Need",
+   "To Be",
+   "Home"
+  ],
+  "accent": "need",
+  "side": "left",
+  "logo": "left",
+  "maxw": 300,
+  "ytop": 170
+ },
+ "08": {
+  "src": "s005",
+  "crop": [
+   0.069,
+   0,
+   0.931,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Your",
+   "Comforter,",
+   "Washed Right"
+  ],
+  "accent": "comforter",
+  "side": "left",
+  "logo": "left",
+  "maxw": 440,
+  "ytop": 170
+ },
+ "10": {
+  "src": "s037",
+  "crop": [
+   0.19,
+   0.12,
+   0.93,
+   0.86
+  ],
+  "blur": [
+   [
+    0.3,
+    0.28,
+    0.39,
+    0.37
+   ]
+  ],
+  "lines": [
+   "Back Clean",
+   "And Folded"
+  ],
+  "accent": "folded",
+  "side": "left",
+  "logo": "left",
+  "maxw": 300,
+  "ytop": 170
+ },
+ "11": {
+  "src": "b4437",
+  "crop": [
+   0,
+   0.1837,
+   1,
+   0.7462
+  ],
+  "blur": [],
+  "lines": [
+   "Pay For",
+   "Actual",
+   "Weight"
+  ],
+  "accent": "actual",
+  "side": "left",
+  "logo": "left",
+  "maxw": 280,
+  "ytop": 170
+ },
+ "12": {
+  "src": "s036",
+  "crop": [
+   0.2,
+   0.08,
+   0.92,
+   0.8
+  ],
+  "blur": [
+   [
+    0.31,
+    0.29,
+    0.38,
+    0.38
+   ]
+  ],
+  "lines": [
+   "Fresh Sheets",
+   "Before Guests"
+  ],
+  "accent": "sheets",
+  "side": "left",
+  "logo": "right",
+  "maxw": 560,
+  "ytop": 52
+ },
+ "13": {
+  "src": "b4444",
+  "crop": [
+   0,
+   0.21875,
+   1,
+   0.78125
+  ],
+  "blur": [],
+  "lines": [
+   "Holiday",
+   "Laundry,",
+   "Handled"
+  ],
+  "accent": "laundry",
+  "side": "left",
+  "logo": "left",
+  "maxw": 330,
+  "ytop": 170
+ },
+ "15": {
+  "src": "s080",
+  "crop": [
+   0.05,
+   0,
+   0.874,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Every Two",
+   "Weeks,",
+   "15% Off"
+  ],
+  "accent": "weeks",
+  "side": "left",
+  "logo": "left",
+  "maxw": 400,
+  "ytop": 170
+ },
+ "05": {
+  "src": "g5",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Let It Snow,",
+   "We Pick Up"
+  ],
+  "accent": "snow",
+  "side": "right",
+  "logo": "right",
+  "maxw": 430,
+  "ytop": 170
+ },
+ "09": {
+  "src": "g9",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Keep The",
+   "Weekend",
+   "Cozy"
+  ],
+  "accent": "weekend",
+  "side": "left",
+  "logo": "left",
+  "maxw": 400,
+  "ytop": 170
+ },
+ "14": {
+  "src": "g14",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Stay Home,",
+   "Stay Warm"
+  ],
+  "accent": "warm",
+  "side": "left",
+  "logo": "left",
+  "maxw": 420,
+  "ytop": 170
+ },
+ "16": {
+  "src": "g16",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "blur": [],
+  "lines": [
+   "Skip The",
+   "Icy",
+   "Sidewalk"
+  ],
+  "accent": "icy",
+  "side": "right",
+  "logo": "right",
+  "maxw": 340,
+  "ytop": 170
+ }
+}
