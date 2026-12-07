@@ -37,6 +37,16 @@ if missing:
     print("Configure em: Settings > Secrets and variables > Actions")
     sys.exit(1)
 
+# ── Fotos agendadas da galeria (só Neptune; não interfere no post) ─────────────
+# Pedido da Rachel em 07/12/2026: 15 fotos por ficha no mês. O post_gbp_media.py
+# publica as fotos de <cliente>/fotos-<mes>/fotos.json cuja data chegou.
+if CLIENTE.startswith('neptune-') and os.path.exists('post_gbp_media.py'):
+    import subprocess
+    try:
+        subprocess.run([sys.executable, 'post_gbp_media.py'], timeout=300)
+    except Exception as e:
+        print(f"AVISO: fotos agendadas falharam ({e}); seguindo com o post.")
+
 # ── Data de hoje ──────────────────────────────────────────────────────────────
 if DATE_OVERRIDE:
     today = DATE_OVERRIDE

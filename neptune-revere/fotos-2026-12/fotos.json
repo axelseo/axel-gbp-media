@@ -1,0 +1,95 @@
+{
+ "mes": "2026-12",
+ "fotos": [
+  {
+   "date": "2026-12-08",
+   "file": "FOTO01.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0270.jpg"
+  },
+  {
+   "date": "2026-12-09",
+   "file": "FOTO02.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0272.jpg"
+  },
+  {
+   "date": "2026-12-11",
+   "file": "FOTO03.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0273.jpg"
+  },
+  {
+   "date": "2026-12-12",
+   "file": "FOTO04.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0276.jpg"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "FOTO05.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0281.jpg"
+  },
+  {
+   "date": "2026-12-15",
+   "file": "FOTO06.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0284.jpg"
+  },
+  {
+   "date": "2026-12-17",
+   "file": "FOTO07.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0288.jpg"
+  },
+  {
+   "date": "2026-12-18",
+   "file": "FOTO08.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0294.jpg"
+  },
+  {
+   "date": "2026-12-20",
+   "file": "FOTO09.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0297.jpg"
+  },
+  {
+   "date": "2026-12-21",
+   "file": "FOTO10.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0301.jpg"
+  },
+  {
+   "date": "2026-12-23",
+   "file": "FOTO11.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0304.jpg"
+  },
+  {
+   "date": "2026-12-24",
+   "file": "FOTO12.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0308.jpg"
+  },
+  {
+   "date": "2026-12-26",
+   "file": "FOTO13.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0316.jpg"
+  },
+  {
+   "date": "2026-12-28",
+   "file": "FOTO14.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0319.jpg"
+  },
+  {
+   "date": "2026-12-30",
+   "file": "FOTO15.jpg",
+   "category": "INTERIOR",
+   "origem": "perry_IMG_0327.jpg"
+  }
+ ]
+}
