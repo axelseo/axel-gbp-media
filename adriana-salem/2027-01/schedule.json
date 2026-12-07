@@ -1,0 +1,69 @@
+{
+  "nome": "Adrianas Permanent Makeup - Salem NH",
+  "github_username": "axelseo",
+  "repo": "axel-gbp-media",
+  "account_id": "accounts/106913209167624384186",
+  "location_id": "locations/2706262564975577739",
+  "language": "en-US",
+  "data_inicio": "2027-01-01",
+  "data_fim": "2027-01-09",
+  "total_posts": 5,
+  "cadencia": "dia sim, dia nao",
+  "origem": "fotos reais da pasta FOTOS NOVAS MAIO 2026; textos novos da Axel (jan/2027)",
+  "cta": {
+    "actionType": "BOOK",
+    "url": "https://adrianaspmu.com/services/?utm_source=gbp&utm_medium=organic&utm_campaign=main_link_to_website_localo-salem-nh"
+  },
+  "posts": [
+    {
+      "date": "2027-01-01",
+      "card": 1,
+      "filename": "CARD01.jpg",
+      "description": "Permanent eyeliner looks natural up close when the line follows your lash line and the color suits your eye. Our Salem, NH studio plans each eyeliner at the consultation. Book at 117A Main Street, Salem, NH.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://adrianaspmu.com/services/?utm_source=gbp&utm_medium=organic&utm_campaign=main_link_to_website_localo-salem-nh&utm_content=post-01"
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "card": 3,
+      "filename": "CARD03.jpg",
+      "description": "Lip blush is matched to your natural lip tone, so the color looks like your own lips, only fresher. The shade is confirmed at the consultation in our Salem, NH studio at 117A Main Street. Book online.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://adrianaspmu.com/services/?utm_source=gbp&utm_medium=organic&utm_campaign=main_link_to_website_localo-salem-nh&utm_content=post-03"
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "card": 5,
+      "filename": "CARD05.jpg",
+      "description": "Brows are shaped to your face, not copied from a template. Our Salem, NH studio measures, draws and approves the shape with you before any pigment goes in. Book at 117A Main Street.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://adrianaspmu.com/services/?utm_source=gbp&utm_medium=organic&utm_campaign=main_link_to_website_localo-salem-nh&utm_content=post-05"
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "card": 7,
+      "filename": "CARD07.jpg",
+      "description": "Your first visit to our Salem, NH studio is a consultation. We look at your skin, your brows or lips and your routine, then agree on the shape and shade before any pigment is placed. Book online.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://adrianaspmu.com/services/?utm_source=gbp&utm_medium=organic&utm_campaign=main_link_to_website_localo-salem-nh&utm_content=post-07"
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "card": 9,
+      "filename": "CARD09.jpg",
+      "description": "Brows that frame the face take planning: the arch, the length and the thickness are set together. Our Salem, NH studio books a consultation first. Book online at 117A Main Street.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://adrianaspmu.com/services/?utm_source=gbp&utm_medium=organic&utm_campaign=main_link_to_website_localo-salem-nh&utm_content=post-09"
+      }
+    }
+  ]
+}
