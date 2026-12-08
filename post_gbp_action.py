@@ -52,7 +52,10 @@ if DATE_OVERRIDE:
     today = DATE_OVERRIDE
     print(f"[MODO TESTE] Postando como se fosse: {today}")
 else:
-    today = datetime.date.today().isoformat()
+    # Data de Nova York, nao UTC: o GitHub atrasa o agendamento (ja rodou 14 h depois)
+    # e, em UTC, a execucao caia no dia seguinte e pulava o post (We Dental, 07/12/2026).
+    from zoneinfo import ZoneInfo
+    today = datetime.datetime.now(ZoneInfo('America/New_York')).date().isoformat()
 
 print(f"Data de postagem: {today}")
 mes = today[:7]  # YYYY-MM
