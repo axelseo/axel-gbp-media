@@ -40,17 +40,35 @@ if missing:
 # ── Fotos agendadas da galeria (só Neptune; não interfere no post) ─────────────
 # Pedido da Rachel em 07/12/2026: 15 fotos por ficha no mês. O post_gbp_media.py
 # publica as fotos de <cliente>/fotos-<mes>/fotos.json cuja data chegou.
-if CLIENTE.startswith('neptune-') and os.path.exists('post_gbp_media.py'):
+if CLIENTE.startswith('neptune-') and os.path.exists('post_gbp_media.py') and not os.environ.get('CATCHUP_FILHO'):
     import subprocess
     try:
         subprocess.run([sys.executable, 'post_gbp_media.py'], timeout=300)
     except Exception as e:
         print(f"AVISO: fotos agendadas falharam ({e}); seguindo com o post.")
 
+# ── Recuperacao de dias perdidos (11/12/2026) ────────────────────────────────
+# O cron do GitHub atrasa muitas horas. Em 10/12 o run da Adriana so rodou depois da
+# meia-noite de Nova York, achou que "hoje" era 11/12 e o card do dia 10 nunca saiu,
+# sem nenhum erro. Agora, sem DATE_OVERRIDE, o robo olha os ultimos 3 dias (data de Nova
+# York) e roda cada um em ordem; o que ja esta na ficha e pulado pelo ja_postado().
+if not DATE_OVERRIDE and not os.environ.get('CATCHUP_FILHO'):
+    import subprocess
+    from zoneinfo import ZoneInfo
+    hoje_ny = datetime.datetime.now(ZoneInfo('America/New_York')).date()
+    falhou = 0
+    for atras in (3, 2, 1, 0):
+        dia = (hoje_ny - datetime.timedelta(days=atras)).isoformat()
+        print(f"\n===== Dia {dia} ({'hoje' if atras == 0 else f'recuperando, {atras} dia(s) atras'}) =====", flush=True)
+        env = dict(os.environ, DATE_OVERRIDE=dia, CATCHUP_FILHO='1')
+        rc = subprocess.run([sys.executable, os.path.abspath(__file__)], env=env).returncode
+        falhou = falhou or rc
+    sys.exit(falhou)
+
 # ── Data de hoje ──────────────────────────────────────────────────────────────
 if DATE_OVERRIDE:
     today = DATE_OVERRIDE
-    print(f"[MODO TESTE] Postando como se fosse: {today}")
+    print(f"[{'RECUPERACAO' if os.environ.get('CATCHUP_FILHO') else 'MODO TESTE'}] Postando como se fosse: {today}")
 else:
     # Data de Nova York, nao UTC: o GitHub atrasa o agendamento (ja rodou 14 h depois)
     # e, em UTC, a execucao caia no dia seguinte e pulava o post (We Dental, 07/12/2026).
