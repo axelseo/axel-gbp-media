@@ -107,10 +107,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/facial-acne-treatment/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-26"
       }
+    },
+    {
+      "date": "2027-02-22",
+      "card": "27",
+      "filename": "F27-27_meet-the-whole-team.jpg",
+      "description": "Best & Beyond Spa is a day spa in Woburn, MA where one team looks after massage, facials, Japanese head spa, waxing and nail care. You can come for a single treatment or combine a few in one visit.\n\nNot sure what to book? Tell us how you have been feeling and how much time you have, and we will point you to a good place to start.\n\nMeet the team and plan your visit to Woburn.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://bestbeyondspa.com/about-us/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-27"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-20",
-  "total_posts": 10
+  "data_fim": "2027-02-22",
+  "total_posts": 11
 }
