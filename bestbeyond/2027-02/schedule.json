@@ -67,10 +67,20 @@
         "actionType": "ORDER",
         "url": "https://bestbeyondspa.com/gift-card/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-22"
       }
+    },
+    {
+      "date": "2027-02-14",
+      "card": "23",
+      "filename": "F23-23_body-skin-and-nails.jpg",
+      "description": "The Signature Spa Escape is a 3.5-hour spa day for one at Best & Beyond Spa in Woburn, MA. It includes a relaxing full-body massage, a customized facial, and a regular manicure and pedicure.\n\nIs today a good day to plan something only for you? One booking takes care of body, skin and nails in the same visit.\n\nBook your spa day in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/package-signature-spa-escape-body-relaxing-treatment-facial-manicure-and-pedicure-regular/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-23"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-12",
-  "total_posts": 6
+  "data_fim": "2027-02-14",
+  "total_posts": 7
 }
