@@ -57,10 +57,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/therapeutic-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-21"
       }
+    },
+    {
+      "date": "2027-02-12",
+      "card": "22",
+      "filename": "F22-22_gift-them-a-head-spa.jpg",
+      "description": "A Japanese head spa is one of the most requested treatments at Best & Beyond Spa in Woburn, MA, and a gift card covers it. You choose the amount, and the gift card is sent by email in minutes.\n\nForgot to plan something for Valentine's Day? They can book whenever they are ready, and choose the head spa, a massage or a facial.\n\nBuy a spa gift card online.",
+      "cta": {
+        "actionType": "ORDER",
+        "url": "https://bestbeyondspa.com/gift-card/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-22"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-10",
-  "total_posts": 5
+  "data_fim": "2027-02-12",
+  "total_posts": 6
 }
