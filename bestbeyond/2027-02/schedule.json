@@ -17,10 +17,20 @@
         "actionType": "ORDER",
         "url": "https://bestbeyondspa.com/gift-card/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-17"
       }
+    },
+    {
+      "date": "2027-02-04",
+      "card": "18",
+      "filename": "F18-18_the-full-couples-escape.jpg",
+      "description": "The Complete Couples' Escape is the fullest couples spa package at Best & Beyond Spa in Woburn, MA. In 2 hours and 30 minutes, each of you has a facial and a relaxing massage with hot stones, plus a manicure or pedicure.\n\nWould you rather give a day together than one more thing to unwrap? It suits Valentine's Day, anniversaries and honeymoons.\n\nBook your couples spa package in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/package-complete-couples-escape-facial-relaxing-massage-bonus-hot-stones-pedi-or-mani/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-18"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-02",
-  "total_posts": 1
+  "data_fim": "2027-02-04",
+  "total_posts": 2
 }
