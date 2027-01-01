@@ -127,10 +127,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/deep-tissue-or-sport-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-28"
       }
+    },
+    {
+      "date": "2027-02-26",
+      "card": "29",
+      "filename": "F29-29_facial-for-two.jpg",
+      "description": "The Couple Facial + Deep Tissue Massage is a 2-hour spa visit for two at Best & Beyond Spa in Woburn, MA. Each of you has a deep cleansing facial and a deep tissue massage with firm pressure.\n\nDo you both prefer a stronger massage? This is the couples package for active partners, or for friends who train together.\n\nBook your couples facial and massage in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/package-couple-facial-deep-tissue-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-29"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-24",
-  "total_posts": 12
+  "data_fim": "2027-02-26",
+  "total_posts": 13
 }
