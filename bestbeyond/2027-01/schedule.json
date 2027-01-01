@@ -47,10 +47,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/massagem-facial/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-04"
       }
+    },
+    {
+      "date": "2027-01-09",
+      "card": "5",
+      "filename": "F05-05_slow-strokes-quiet-hour.jpg",
+      "description": "A relaxing massage is a full-body massage with gentle to moderate pressure and slow, flowing strokes. At Best & Beyond Spa in Woburn, MA, you choose 60 or 90 minutes.\n\nIs your week louder than you would like? This session is for anyone who wants quiet time without intense pressure. If you prefer firmer work, ask about deep tissue instead.\n\nBook your relaxing massage in Woburn, close to Burlington, Winchester and Stoneham.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/relaxing-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-05"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-07",
-  "total_posts": 4
+  "data_fim": "2027-01-09",
+  "total_posts": 5
 }
