@@ -67,10 +67,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/body-scrub-wrap-and-relaxing-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-06"
       }
+    },
+    {
+      "date": "2027-01-13",
+      "card": "7",
+      "filename": "F07-07_the-sisters-behind-it.jpg",
+      "description": "Best & Beyond Spa is a day spa in Woburn, MA founded by two sisters, Dayanna and Davilla. Davilla brings more than 15 years of experience in massage therapy, and the team covers massage, facials, Japanese head spa, waxing and nail care.\n\nDo you like to know who will be taking care of you? Come in, tell us how you have been feeling, and we will help you choose where to start.\n\nBook your first visit to our Woburn day spa.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://bestbeyondspa.com/about-us/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-07"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-11",
-  "total_posts": 6
+  "data_fim": "2027-01-13",
+  "total_posts": 7
 }
