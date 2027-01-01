@@ -1,0 +1,26 @@
+{
+  "nome": "Best Beyond Spa",
+  "github_username": "axelseo",
+  "repo": "axel-gbp-media",
+  "account_id": "accounts/115888258733027607828",
+  "location_id": "locations/8603876297154705446",
+  "language": "en-US",
+  "cadencia": "dia sim, dia nao",
+  "mes": "2027-01",
+  "posts": [
+    {
+      "date": "2027-01-01",
+      "card": "1",
+      "filename": "F01-01_unhurried-from-the-start.jpg",
+      "description": "A Japanese head spa is a slow scalp and hair ritual: a deep scalp cleanse, steam and hydrating care, then an unhurried massage of the head, neck and shoulders. At Best & Beyond Spa in Woburn, MA, it is the most requested service and a favorite first visit for new guests.\n\nWhat would it feel like to begin the new year without rushing? You lie back, close your eyes and let someone else keep track of time.\n\nBook your Japanese head spa in Woburn online.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/japanese-head-spa-w-shoulder-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-01"
+      }
+    }
+  ],
+  "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
+  "data_inicio": "2027-01-01",
+  "data_fim": "2027-01-01",
+  "total_posts": 1
+}
