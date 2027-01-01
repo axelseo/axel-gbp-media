@@ -97,10 +97,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/dermaplaning-or-microdermabrasion/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-09"
       }
+    },
+    {
+      "date": "2027-01-19",
+      "card": "10",
+      "filename": "F10-10_focused-where-it-counts.jpg",
+      "description": "Therapeutic massage is a 60-minute session focused on specific areas, such as a tight neck, tense shoulders or a tired lower back. At Best & Beyond Spa in Woburn, MA, it begins with a short conversation about what you feel and where.\n\nIs there one spot you keep stretching all day long? Instead of a full-body routine, your therapist spends the time where you ask for it.\n\nBook your therapeutic massage in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/therapeutic-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-10"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-17",
-  "total_posts": 9
+  "data_fim": "2027-01-19",
+  "total_posts": 10
 }
