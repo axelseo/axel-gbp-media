@@ -1,0 +1,26 @@
+{
+  "nome": "Best Beyond Spa",
+  "github_username": "axelseo",
+  "repo": "axel-gbp-media",
+  "account_id": "accounts/115888258733027607828",
+  "location_id": "locations/8603876297154705446",
+  "language": "en-US",
+  "cadencia": "dia sim, dia nao",
+  "mes": "2027-02",
+  "posts": [
+    {
+      "date": "2027-02-02",
+      "card": "17",
+      "filename": "F17-17_let-them-choose.jpg",
+      "description": "A Best & Beyond Spa gift card is sent by email and lands in the inbox in minutes. You choose the amount, and they choose the treatment: massage, facial, Japanese head spa, nail care or a full spa day in Woburn, MA.\n\nStill looking for a Valentine's gift that does not need wrapping? This one also leaves the date up to them.\n\nBuy your spa gift card online.",
+      "cta": {
+        "actionType": "ORDER",
+        "url": "https://bestbeyondspa.com/gift-card/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-17"
+      }
+    }
+  ],
+  "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
+  "data_inicio": "2027-02-02",
+  "data_fim": "2027-02-02",
+  "total_posts": 1
+}
