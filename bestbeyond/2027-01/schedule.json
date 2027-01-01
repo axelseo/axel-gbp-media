@@ -137,10 +137,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/package-couple-japanese-head-spa/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-13"
       }
+    },
+    {
+      "date": "2027-01-27",
+      "card": "14",
+      "filename": "F14-14_warm-stones-slow-hands.jpg",
+      "description": "A hot stone massage adds smooth, warm stones to a relaxing massage. At Best & Beyond Spa in Woburn, MA, it is part of the Couple Tranquil Escape, a 2-hour visit for two with a cleansing, hydrating facial and a massage with hot stones.\n\nWho would you like to share a slow winter afternoon with? Partners, friends, sisters and mothers with daughters are all welcome.\n\nBook the Couple Tranquil Escape in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/package-couple-tranquil-escape-facial-and-relaxing-massage-with-hot-stones/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-14"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-25",
-  "total_posts": 13
+  "data_fim": "2027-01-27",
+  "total_posts": 14
 }
