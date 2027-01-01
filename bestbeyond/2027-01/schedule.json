@@ -157,10 +157,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/japanese-head-spa-and-salon/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-15"
       }
+    },
+    {
+      "date": "2027-01-31",
+      "card": "16",
+      "filename": "F16-16_three-treatments-one-visit.jpg",
+      "description": "The Zen Harmony Experience is a spa day package that brings together a massage, a facial and a Japanese head spa. At Best & Beyond Spa in Woburn, MA, the three treatments happen in one visit, so you do not have to plan each appointment separately.\n\nCan't decide between your shoulders, your skin and your scalp? With this package, you do not have to.\n\nBook the Zen Harmony Experience in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/package-zen-harmony-experience-massage-facial-japanese-head-spa/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-16"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-29",
-  "total_posts": 15
+  "data_fim": "2027-01-31",
+  "total_posts": 16
 }
