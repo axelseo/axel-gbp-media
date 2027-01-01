@@ -57,10 +57,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/relaxing-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-05"
       }
+    },
+    {
+      "date": "2027-01-11",
+      "card": "6",
+      "filename": "F06-06_scrub-wrap-massage.jpg",
+      "description": "A body scrub and wrap is a full-body treatment in three steps: an exfoliating scrub, a nourishing wrap and a relaxing massage to finish. At Best & Beyond Spa in Woburn, MA, all three fit into one 90-minute visit.\n\nDoes your skin feel dry or rough once the heating is on every day? The scrub lifts away dull surface skin, and the wrap leaves it feeling softer.\n\nBook your body scrub, wrap and massage in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/body-scrub-wrap-and-relaxing-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-06"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-09",
-  "total_posts": 5
+  "data_fim": "2027-01-11",
+  "total_posts": 6
 }
