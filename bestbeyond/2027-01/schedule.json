@@ -77,10 +77,20 @@
         "actionType": "LEARN_MORE",
         "url": "https://bestbeyondspa.com/about-us/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-07"
       }
+    },
+    {
+      "date": "2027-01-15",
+      "card": "8",
+      "filename": "F08-08_plan-an-hour-for-two.jpg",
+      "description": "A couples massage is a massage for two, side by side in the same private room. At Best & Beyond Spa in Woburn, MA, you can choose 60 or 90 minutes, with slow strokes and gentle to moderate pressure.\n\nThinking ahead to Valentine's Day? Choosing the time early gives you both more options, and it is one plan you will not have to improvise.\n\nBook your couples massage in Woburn online.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/couple-relaxing-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-08"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-13",
-  "total_posts": 7
+  "data_fim": "2027-01-15",
+  "total_posts": 8
 }
