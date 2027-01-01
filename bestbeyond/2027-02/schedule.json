@@ -87,10 +87,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/eyebrow-shaping-with-tint/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-24"
       }
+    },
+    {
+      "date": "2027-02-18",
+      "card": "25",
+      "filename": "F25-25_only-the-roots.jpg",
+      "description": "A root touch-up colors only the new growth and blends it with your current shade, so the rest of your color stays as it is. At Best & Beyond Spa in Woburn, MA, the appointment takes about 1 hour and 10 minutes.\n\nAre your roots starting to show? That often happens four to six weeks after coloring. It also pairs easily with a Japanese head spa in the same visit.\n\nBook your root touch-up in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/root-touch-up/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-25"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-16",
-  "total_posts": 8
+  "data_fim": "2027-02-18",
+  "total_posts": 9
 }
