@@ -137,10 +137,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/package-couple-facial-deep-tissue-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-29"
       }
+    },
+    {
+      "date": "2027-02-28",
+      "card": "30",
+      "filename": "F30-30_head-to-toe-in-one-visit.jpg",
+      "description": "The Luxe Harmony Spa Day brings together a massage, a facial, a Japanese head spa, and a manicure and pedicure. At Best & Beyond Spa in Woburn, MA, it all happens in one visit.\n\nWhat would you do with a day that asks nothing of you? It is a good choice for a birthday, a milestone, or the end of a long winter.\n\nBook the Luxe Harmony Spa Day in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/package-luxe-harmony-spa-day-massage-facial-japanese-head-spa-mani-pedi/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-30"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-26",
-  "total_posts": 13
+  "data_fim": "2027-02-28",
+  "total_posts": 14
 }
