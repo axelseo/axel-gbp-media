@@ -37,10 +37,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/pedicure/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-19"
       }
+    },
+    {
+      "date": "2027-02-08",
+      "card": "20",
+      "filename": "F20-20_two-tables-one-room.jpg",
+      "description": "Couples massage in Woburn, MA works for more than couples. At Best & Beyond Spa, partners, friends and family members can book side-by-side massages in the same private room, for 60 or 90 minutes.\n\nStill deciding what to do for Valentine's Day? Check the open times online, or send a gift card by email and let them pick the day.\n\nBook your couples massage at Best & Beyond Spa in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/couple-relaxing-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-20"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-06",
-  "total_posts": 3
+  "data_fim": "2027-02-08",
+  "total_posts": 4
 }
