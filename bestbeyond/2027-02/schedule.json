@@ -97,10 +97,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/root-touch-up/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-25"
       }
+    },
+    {
+      "date": "2027-02-20",
+      "card": "26",
+      "filename": "F26-26_a-facial-for-breakouts.jpg",
+      "description": "The Facial Acne Treatment at Best & Beyond Spa in Woburn, MA is a 90-minute facial for skin with clogged pores and breakouts. It includes a quick consult, cleansing in stages, exfoliation chosen for your skin and calming hydration.\n\nDoes your skin feel oily in some spots and tight in others? Extractions are done only when appropriate, and you leave with guidance for your routine at home.\n\nBook your acne facial in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/facial-acne-treatment/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-26"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-18",
-  "total_posts": 9
+  "data_fim": "2027-02-20",
+  "total_posts": 10
 }
