@@ -87,10 +87,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/couple-relaxing-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-08"
       }
+    },
+    {
+      "date": "2027-01-17",
+      "card": "9",
+      "filename": "F09-09_35-minutes-for-your-skin.jpg",
+      "description": "Dermaplaning is an exfoliation that removes dead surface skin and fine facial hair with a sterile blade and short, light strokes. At Best & Beyond Spa in Woburn, MA, the session takes 35 minutes and ends with calming, hydrating care.\n\nDoes your makeup cling to dry patches in winter? A smoother-looking surface can make it easier to apply.\n\nBook your dermaplaning appointment in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/dermaplaning-or-microdermabrasion/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-09"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-15",
-  "total_posts": 8
+  "data_fim": "2027-01-17",
+  "total_posts": 9
 }
