@@ -117,10 +117,20 @@
         "actionType": "LEARN_MORE",
         "url": "https://bestbeyondspa.com/membership-single-plans/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-11"
       }
+    },
+    {
+      "date": "2027-01-23",
+      "card": "12",
+      "filename": "F12-12_hands-that-look-cared-for.jpg",
+      "description": "A manicure at Best & Beyond Spa in Woburn, MA covers trimming, shaping, cuticle care, light buffing and polish, or a natural shine if you prefer no color. Cold weather can dry the hands quickly, and regular care keeps nails looking neat.\n\nWhat do people notice first when you hand them something? You can also pair your manicure with a pedicure or a facial.\n\nBook your manicure in Woburn online.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/manicure/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-12"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-21",
-  "total_posts": 11
+  "data_fim": "2027-01-23",
+  "total_posts": 12
 }
