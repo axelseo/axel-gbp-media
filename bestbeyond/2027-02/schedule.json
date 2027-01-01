@@ -77,10 +77,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/package-signature-spa-escape-body-relaxing-treatment-facial-manicure-and-pedicure-regular/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-23"
       }
+    },
+    {
+      "date": "2027-02-16",
+      "card": "24",
+      "filename": "F24-24_brows-with-definition.jpg",
+      "description": "Eyebrow shaping with tint shapes your brows and then tints them for a fuller, more defined look. At Best & Beyond Spa in Woburn, MA, the appointment takes about 40 minutes.\n\nDo you fill in your brows every morning? Tint adds temporary color to the fine, light hairs that are hard to see, which suits sparse or uneven brows.\n\nBook your eyebrow shaping with tint in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/eyebrow-shaping-with-tint/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-24"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-14",
-  "total_posts": 7
+  "data_fim": "2027-02-16",
+  "total_posts": 8
 }
