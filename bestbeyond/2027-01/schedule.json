@@ -17,10 +17,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/japanese-head-spa-w-shoulder-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-01"
       }
+    },
+    {
+      "date": "2027-01-03",
+      "card": "2",
+      "filename": "F02-02_firm-pressure-your-call.jpg",
+      "description": "Deep tissue massage uses slow, controlled, firm pressure on the deeper layers of muscle. At Best & Beyond Spa in Woburn, MA, you can book 60 or 90 minutes, and your therapist checks in on pressure throughout the session.\n\nBack at the gym, or back at the desk, and feeling it in your shoulders? Tell us which areas need the most attention and the session is planned around them.\n\nBook your deep tissue massage in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/deep-tissue-or-sport-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-02"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-01",
-  "total_posts": 1
+  "data_fim": "2027-01-03",
+  "total_posts": 2
 }
