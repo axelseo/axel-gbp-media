@@ -147,10 +147,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/package-couple-tranquil-escape-facial-and-relaxing-massage-with-hot-stones/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-14"
       }
+    },
+    {
+      "date": "2027-01-29",
+      "card": "15",
+      "filename": "F15-15_your-first-head-spa.jpg",
+      "description": "Your first Japanese head spa is easy to prepare for: come as you are and tell us how your scalp has been feeling. At Best & Beyond Spa in Woburn, MA, the session moves from scalp cleansing to steam, hydration and a slow massage that ends at the neck and shoulders.\n\nHave you been curious about head spa videos and wondered what it is like in person? Now you know the order of things.\n\nBook your first Japanese head spa in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/japanese-head-spa-and-salon/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-15"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-27",
-  "total_posts": 14
+  "data_fim": "2027-01-29",
+  "total_posts": 15
 }
