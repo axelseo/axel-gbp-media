@@ -127,10 +127,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/manicure/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-12"
       }
+    },
+    {
+      "date": "2027-01-25",
+      "card": "13",
+      "filename": "F13-13_head-spa-side-by-side.jpg",
+      "description": "A couples Japanese head spa is the head spa ritual for two, side by side in one 70-minute session. At Best & Beyond Spa in Woburn, MA, it includes a deep scalp cleanse, a slow scalp massage, aromatherapy and neck and shoulder care.\n\nLooking for a Valentine's date that is not another dinner reservation? This is time together with the phones put away.\n\nBook your couples Japanese head spa in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/package-couple-japanese-head-spa/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-13"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-23",
-  "total_posts": 12
+  "data_fim": "2027-01-25",
+  "total_posts": 13
 }
