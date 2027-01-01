@@ -107,10 +107,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/therapeutic-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-10"
       }
+    },
+    {
+      "date": "2027-01-21",
+      "card": "11",
+      "filename": "F11-11_make-it-monthly.jpg",
+      "description": "A spa membership is a monthly plan for regular self-care. Best & Beyond Spa in Woburn, MA has three individual plans, Essential Glow, Radiant Wellness and VIP Beauty Luxe, plus the Together Glow Plan for couples.\n\nIs taking care of yourself the first thing to leave your calendar? A monthly plan keeps a place for it, with facial and body treatments already chosen.\n\nCompare the spa membership plans and pick yours.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://bestbeyondspa.com/membership-single-plans/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-11"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-19",
-  "total_posts": 10
+  "data_fim": "2027-01-21",
+  "total_posts": 11
 }
