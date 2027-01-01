@@ -117,10 +117,20 @@
         "actionType": "LEARN_MORE",
         "url": "https://bestbeyondspa.com/about-us/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-27"
       }
+    },
+    {
+      "date": "2027-02-24",
+      "card": "28",
+      "filename": "F28-28_for-runners-and-lifters.jpg",
+      "description": "Sports massage uses slow, firm pressure on the muscles you train the most. At Best & Beyond Spa in Woburn, MA, it is a favorite of runners, lifters and active people, and you can book 60 or 90 minutes.\n\nIs there a spot that feels tight after every workout? Show your therapist where, and the pressure is adjusted to your tolerance during the whole session.\n\nBook your sports massage in Woburn.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/deep-tissue-or-sport-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-02&utm_content=jan27-card-28"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-02",
-  "data_fim": "2027-02-22",
-  "total_posts": 11
+  "data_fim": "2027-02-24",
+  "total_posts": 12
 }
