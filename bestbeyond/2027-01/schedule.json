@@ -27,10 +27,20 @@
         "actionType": "BOOK",
         "url": "https://bestbeyondspa.com/deep-tissue-or-sport-massage/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-02"
       }
+    },
+    {
+      "date": "2027-01-05",
+      "card": "3",
+      "filename": "F03-03_what-a-facial-includes.jpg",
+      "description": "A Signature Facial is a professional deep-cleansing facial. At Best & Beyond Spa in Woburn, MA, it starts with a quick consult, followed by a two-step cleanse, exfoliation chosen for your skin, extractions when appropriate and a hydrating finish.\n\nNot sure which facial to book first? This is the one to start with, because each step is adjusted to your skin on the day you come in.\n\nBook your Signature Facial in Woburn online.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://bestbeyondspa.com/signature-facial-cleansing-bb-spa/?utm_source=gbp&utm_medium=post&utm_campaign=bestbeyond-2027-01&utm_content=jan27-card-03"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-01-01",
-  "data_fim": "2027-01-03",
-  "total_posts": 2
+  "data_fim": "2027-01-05",
+  "total_posts": 3
 }
