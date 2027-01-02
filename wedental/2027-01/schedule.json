@@ -7,8 +7,8 @@
   "language": "en-US",
   "cadencia": "dia sim, dia nao",
   "data_inicio": "2027-01-02",
-  "data_fim": "2027-01-18",
-  "total_posts": 9,
+  "data_fim": "2027-01-20",
+  "total_posts": 10,
   "cta": {
     "actionType": "BOOK",
     "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01"
@@ -102,6 +102,16 @@
       "cta": {
         "actionType": "LEARN_MORE",
         "url": "https://wedentalboca.com/membership/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-06"
+      }
+    },
+    {
+      "date": "2027-01-20",
+      "card": "7",
+      "filename": "F07-07_what-shapes-the-cost.jpg",
+      "description": "The cost of a dental implant in Boca Raton depends on your case, not only on the implant. The number of teeth, the crown, and steps such as a bone graft can all change the total.\n\nThat is why two people can hear different numbers for what sounds like the same treatment. Would a written plan make the decision easier?\n\nRead our guide, then ask We Dental in Boca Raton, Florida for an exam.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://wedentalboca.com/blog/dental-implant-cost-boca-raton/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-07"
       }
     }
   ]
