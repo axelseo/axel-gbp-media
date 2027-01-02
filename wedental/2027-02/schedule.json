@@ -117,10 +117,20 @@
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/oral-rehabilitation-services/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-23"
       }
+    },
+    {
+      "date": "2027-02-23",
+      "card": "24",
+      "filename": "F24-24_planning-the-payment.jpg",
+      "description": "Dental implant financing in Boca Raton can turn one large payment into a plan you can budget for. The right moment to ask is after the exam, when you know which steps your case needs.\n\nBring your questions: what is included, what happens first, and what can be done in phases. Is cost the part that has kept you waiting?\n\nRead our guide, then talk to We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://wedentalboca.com/blog/dental-implant-financing-boca-raton/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-24"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-21",
-  "total_posts": 11
+  "data_fim": "2027-02-23",
+  "total_posts": 12
 }
