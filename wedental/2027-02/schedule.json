@@ -77,10 +77,20 @@
         "actionType": "LEARN_MORE",
         "url": "https://wedentalboca.com/blog/first-dental-check-up-boca-raton/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-19"
       }
+    },
+    {
+      "date": "2027-02-15",
+      "card": "20",
+      "filename": "F20-20_small-chip-small-fix.jpg",
+      "description": "Composite veneers in Boca Raton can cover a small chip, a gap or an uneven edge with tooth-colored resin shaped right on the tooth. Many cases are completed in a single visit.\n\nThey are usually more conservative to place than porcelain, and they can be repaired. They can also stain more over time, and we tell you that before you choose. Is there one tooth that always catches your eye?\n\nBook a visit at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/composite-veneers/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-20"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-13",
-  "total_posts": 7
+  "data_fim": "2027-02-15",
+  "total_posts": 8
 }
