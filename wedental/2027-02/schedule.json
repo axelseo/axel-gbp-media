@@ -37,10 +37,20 @@
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/crowns-bridges/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-15"
       }
+    },
+    {
+      "date": "2027-02-07",
+      "card": "16",
+      "filename": "F16-16_one-office-for-everyone.jpg",
+      "description": "A family dentist in West Boca Raton can look after check-ups and cleanings for adults and children in one place. At We Dental, that place is on Glades Road, close to Boca Del Mar and Town Center.\n\nScheduling visits close together means fewer trips and fewer forgotten appointments. Whose check-up is overdue at your house?\n\nBook your family's visits at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/general-check-up/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-16"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-05",
-  "total_posts": 3
+  "data_fim": "2027-02-07",
+  "total_posts": 4
 }
