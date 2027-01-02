@@ -57,10 +57,20 @@
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/teeth-whitening/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-17"
       }
+    },
+    {
+      "date": "2027-02-11",
+      "card": "18",
+      "filename": "F18-18_fixed-teeth-or-denture.jpg",
+      "description": "A fixed full arch on dental implants stays in your mouth. A removable denture comes out for cleaning. Both replace missing teeth, and they feel different day to day.\n\nIf you live in or near Broken Sound, We Dental can explain both at one visit in Boca Raton, with an exam and a 3D scan to see what your jaw allows. Which one fits your routine?\n\nBook a consultation at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/full-mouth-dental-implants/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-18"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-09",
-  "total_posts": 5
+  "data_fim": "2027-02-11",
+  "total_posts": 6
 }
