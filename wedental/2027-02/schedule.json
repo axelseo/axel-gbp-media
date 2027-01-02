@@ -97,10 +97,20 @@
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/facial-peel/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-21"
       }
+    },
+    {
+      "date": "2027-02-19",
+      "card": "22",
+      "filename": "F22-22_a-calmer-visit.jpg",
+      "description": "Nervous about the dentist? Many people in Boca Raton are, and it helps to say so when you book. At We Dental, you can ask questions, take a break, and hear what comes next before it happens.\n\nIt can also be a visit with no treatment at all: an exam, a conversation, and a plan to think about. What would make your next appointment easier?\n\nBook a visit at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/contact/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-22"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-17",
-  "total_posts": 9
+  "data_fim": "2027-02-19",
+  "total_posts": 10
 }
