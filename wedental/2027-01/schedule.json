@@ -7,8 +7,8 @@
   "language": "en-US",
   "cadencia": "dia sim, dia nao",
   "data_inicio": "2027-01-02",
-  "data_fim": "2027-01-10",
-  "total_posts": 5,
+  "data_fim": "2027-01-12",
+  "total_posts": 6,
   "cta": {
     "actionType": "BOOK",
     "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01"
@@ -62,6 +62,16 @@
       "cta": {
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/dental-veneers/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-02"
+      }
+    },
+    {
+      "date": "2027-01-12",
+      "card": "3",
+      "filename": "F03-03_start-with-a-check-up.jpg",
+      "description": "A dental check-up in Boca Raton is a routine exam of your teeth, gums and mouth, with X-rays when needed. Most patients come every six months, and your dentist may suggest a different schedule for you.\n\nHas it been longer than you planned? That is a common reason to call, not a reason to wait. Small problems are usually simpler to treat when they are found early.\n\nBook your check-up at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/general-check-up/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-03"
       }
     }
   ]
