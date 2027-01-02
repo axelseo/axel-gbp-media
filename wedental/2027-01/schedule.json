@@ -7,8 +7,8 @@
   "language": "en-US",
   "cadencia": "dia sim, dia nao",
   "data_inicio": "2027-01-02",
-  "data_fim": "2027-01-28",
-  "total_posts": 14,
+  "data_fim": "2027-01-30",
+  "total_posts": 15,
   "cta": {
     "actionType": "BOOK",
     "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01"
@@ -152,6 +152,16 @@
       "cta": {
         "actionType": "LEARN_MORE",
         "url": "https://wedentalboca.com/blog/botox-for-tmj-jaw-pain-boca-raton/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-11"
+      }
+    },
+    {
+      "date": "2027-01-30",
+      "card": "12",
+      "filename": "F12-12_can-this-tooth-be-saved.jpg",
+      "description": "A tooth extraction in Boca Raton is recommended only when saving the tooth is no longer the healthier option. An exam with digital X-rays gives a clear answer first.\n\nIf the tooth does need to come out, the next step is planned in the same conversation, including whether you want to replace it. Is there a tooth you have been avoiding when you chew?\n\nBook an exam at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/tooth-extraction/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-12"
       }
     }
   ]
