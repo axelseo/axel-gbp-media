@@ -7,8 +7,8 @@
   "language": "en-US",
   "cadencia": "dia sim, dia nao",
   "data_inicio": "2027-01-02",
-  "data_fim": "2027-01-08",
-  "total_posts": 4,
+  "data_fim": "2027-01-10",
+  "total_posts": 5,
   "cta": {
     "actionType": "BOOK",
     "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01"
@@ -52,6 +52,16 @@
       "cta": {
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/full-mouth-dental-implants/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-01"
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "card": "2",
+      "filename": "F02-02_lab-or-chair.jpg",
+      "description": "Dental veneers in Boca Raton come in two types. Porcelain veneers are custom-made in a lab and take more than one visit. Composite veneers are shaped directly on the tooth, often in a single visit.\n\nPorcelain resists stains well. Composite is easier to repair and adjust. Which one matters more to you: fewer visits or longer wear?\n\nBook a visit at We Dental in Boca Raton, Florida and compare both with your dentist.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/dental-veneers/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-02"
       }
     }
   ]
