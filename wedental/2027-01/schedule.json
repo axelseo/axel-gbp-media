@@ -7,8 +7,8 @@
   "language": "en-US",
   "cadencia": "dia sim, dia nao",
   "data_inicio": "2027-01-02",
-  "data_fim": "2027-01-22",
-  "total_posts": 11,
+  "data_fim": "2027-01-24",
+  "total_posts": 12,
   "cta": {
     "actionType": "BOOK",
     "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01"
@@ -122,6 +122,16 @@
       "cta": {
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/dental-cleaning/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-08"
+      }
+    },
+    {
+      "date": "2027-01-24",
+      "card": "9",
+      "filename": "F09-09_a-plan-for-your-smile.jpg",
+      "description": "A smile makeover in Boca Raton is a plan that combines the treatments your smile needs, in the right order. It may include whitening, veneers, gum contouring or a crown, and sometimes only one of them.\n\nThe first visit is a conversation about what you would like to change and what you would rather keep. What do you notice first in your photos?\n\nBook a consultation at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/smile-makeover/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-09"
       }
     }
   ]
