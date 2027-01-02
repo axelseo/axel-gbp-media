@@ -67,10 +67,20 @@
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/full-mouth-dental-implants/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-18"
       }
+    },
+    {
+      "date": "2027-02-13",
+      "card": "19",
+      "filename": "F19-19_your-first-visit.jpg",
+      "description": "Your first dental check-up in Boca Raton is mostly about getting to know you. You fill out your health history, the dentist examines your teeth and gums, and X-rays are taken when needed.\n\nYou leave knowing what is fine, what needs attention, and what can wait. Is not knowing what to expect the reason you have been putting it off?\n\nRead our first-visit guide, then plan yours at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://wedentalboca.com/blog/first-dental-check-up-boca-raton/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-19"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-11",
-  "total_posts": 6
+  "data_fim": "2027-02-13",
+  "total_posts": 7
 }
