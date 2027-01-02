@@ -107,10 +107,20 @@
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/contact/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-22"
       }
+    },
+    {
+      "date": "2027-02-21",
+      "card": "23",
+      "filename": "F23-23_several-teeth-one-plan.jpg",
+      "description": "Oral rehabilitation in Boca Raton is for mouths where several teeth are worn, damaged or missing at the same time. Instead of fixing one tooth at a time, the dentist looks at your bite, gums and teeth together.\n\nThe plan may combine implants, crowns, bridges or veneers, in an order where each step supports the next. Have you been repairing one thing after another?\n\nBook an exam at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/oral-rehabilitation-services/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-23"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-19",
-  "total_posts": 10
+  "data_fim": "2027-02-21",
+  "total_posts": 11
 }
