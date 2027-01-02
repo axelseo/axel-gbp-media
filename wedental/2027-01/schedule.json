@@ -7,8 +7,8 @@
   "language": "en-US",
   "cadencia": "dia sim, dia nao",
   "data_inicio": "2027-01-02",
-  "data_fim": "2027-01-24",
-  "total_posts": 12,
+  "data_fim": "2027-01-26",
+  "total_posts": 13,
   "cta": {
     "actionType": "BOOK",
     "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01"
@@ -132,6 +132,16 @@
       "cta": {
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/smile-makeover/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-09"
+      }
+    },
+    {
+      "date": "2027-01-26",
+      "card": "10",
+      "filename": "F10-10_missing-several-teeth.jpg",
+      "description": "Full mouth dental implants replace an entire row of missing teeth with a fixed set. If you live in or near Boca West, We Dental is on Glades Road in Boca Raton.\n\nUnlike a removable denture, the new teeth stay in place when you eat and speak. An exam and a 3D scan show whether implants are an option for you. Are you tired of planning meals around your teeth?\n\nBook a consultation at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/full-mouth-dental-implants/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-10"
       }
     }
   ]
