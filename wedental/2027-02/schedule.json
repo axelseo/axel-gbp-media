@@ -17,10 +17,20 @@
         "actionType": "LEARN_MORE",
         "url": "https://wedentalboca.com/about/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-13"
       }
+    },
+    {
+      "date": "2027-02-03",
+      "card": "14",
+      "filename": "F14-14_why-we-take-photos.jpg",
+      "description": "Planning porcelain veneers in Boca Raton starts before any tooth is touched. Photos help the dentist study the shape of your teeth, your gum line and the way you smile.\n\nEach veneer is a thin porcelain shell made in a lab to fit one tooth, so the planning matters as much as the material. What would you like to keep about your smile?\n\nBook a veneer consultation at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/porcelain-veneers/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-14"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-01",
-  "total_posts": 1
+  "data_fim": "2027-02-03",
+  "total_posts": 2
 }
