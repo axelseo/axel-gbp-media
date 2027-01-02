@@ -87,10 +87,20 @@
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/composite-veneers/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-20"
       }
+    },
+    {
+      "date": "2027-02-17",
+      "card": "21",
+      "filename": "F21-21_skin-care-with-a-plan.jpg",
+      "description": "A facial peel in Boca Raton works on the surface of the skin, where texture and tone show the most. At We Glow, the facial aesthetics side of We Dental, it starts with a look at your skin and your routine.\n\nThe type of peel depends on your skin, and some people are better served by another treatment. What would you like to change first?\n\nBook a We Glow visit at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/facial-peel/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-21"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-15",
-  "total_posts": 8
+  "data_fim": "2027-02-17",
+  "total_posts": 9
 }
