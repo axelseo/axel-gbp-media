@@ -137,10 +137,20 @@
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/general-check-up/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-25"
       }
+    },
+    {
+      "date": "2027-02-27",
+      "card": "26",
+      "filename": "F26-26_choosing-a-cosmetic-dentist.jpg",
+      "description": "Choosing a cosmetic dentist in Boca Raton is easier with the right questions. Ask how your case would be planned, what your options are, and what happens if you decide to do less.\n\nA good consultation should leave you with answers, not pressure. What would you need to hear to feel comfortable?\n\nRead our guide, then bring your questions to We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://wedentalboca.com/blog/how-to-choose-a-cosmetic-dentist-boca-raton/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-26"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-25",
-  "total_posts": 13
+  "data_fim": "2027-02-27",
+  "total_posts": 14
 }
