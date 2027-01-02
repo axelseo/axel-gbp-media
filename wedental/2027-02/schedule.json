@@ -127,10 +127,20 @@
         "actionType": "LEARN_MORE",
         "url": "https://wedentalboca.com/blog/dental-implant-financing-boca-raton/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-24"
       }
+    },
+    {
+      "date": "2027-02-25",
+      "card": "25",
+      "filename": "F25-25_what-x-rays-show.jpg",
+      "description": "Dental X-rays show what an exam alone cannot: decay between teeth, the level of the bone, and the roots under the gum. In Boca Raton, we take them when they are needed, not at every visit.\n\nAsk to see your images and have them explained. It is your mouth, and the picture often makes the plan easier to understand. Have you ever seen yours?\n\nBook your check-up at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/general-check-up/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-25"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-23",
-  "total_posts": 12
+  "data_fim": "2027-02-25",
+  "total_posts": 13
 }
