@@ -27,10 +27,20 @@
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/porcelain-veneers/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-14"
       }
+    },
+    {
+      "date": "2027-02-05",
+      "card": "15",
+      "filename": "F15-15_a-crown-protects.jpg",
+      "description": "A dental crown in Boca Raton is a custom cap that covers a cracked, worn or weakened tooth and restores its shape. It is also often used after a root canal and on top of a dental implant.\n\nA crown stays in place and is not removed like a denture. Is there a tooth with a large old filling that worries you?\n\nBook an exam at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/crowns-bridges/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-15"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-03",
-  "total_posts": 2
+  "data_fim": "2027-02-05",
+  "total_posts": 3
 }
