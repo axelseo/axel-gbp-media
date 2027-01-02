@@ -7,8 +7,8 @@
   "language": "en-US",
   "cadencia": "dia sim, dia nao",
   "data_inicio": "2027-01-02",
-  "data_fim": "2027-01-12",
-  "total_posts": 6,
+  "data_fim": "2027-01-14",
+  "total_posts": 7,
   "cta": {
     "actionType": "BOOK",
     "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01"
@@ -72,6 +72,16 @@
       "cta": {
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/general-check-up/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-03"
+      }
+    },
+    {
+      "date": "2027-01-14",
+      "card": "4",
+      "filename": "F04-04_before-the-implant.jpg",
+      "description": "A single tooth implant in Boca Raton starts with an exam and 3D imaging, not with surgery. The images show how much jawbone there is and where the implant would sit.\n\nAn implant is a titanium post that replaces the root, topped with a custom crown. It stands on its own, without using the teeth beside it. Have you been living with one empty space?\n\nBook an implant consultation at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/single-tooth-implant/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-04"
       }
     }
   ]
