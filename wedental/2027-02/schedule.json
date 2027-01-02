@@ -1,0 +1,26 @@
+{
+  "nome": "We Dental",
+  "github_username": "axelseo",
+  "repo": "axel-gbp-media",
+  "account_id": "accounts/113986905587764446733",
+  "location_id": "locations/3282000275023594819",
+  "language": "en-US",
+  "cadencia": "dia sim, dia nao",
+  "mes": "2027-02",
+  "posts": [
+    {
+      "date": "2027-02-01",
+      "card": "13",
+      "filename": "F13-13_people-behind-we-dental.jpg",
+      "description": "We Dental is a dental office on Glades Road in Boca Raton, with general, cosmetic and implant dentistry in the same place. We Glow, our facial aesthetics side, is here too.\n\nThat means your check-up, your crown and your smile plan do not have to live in three different offices. Would it help to have one team that knows your history?\n\nMeet the team at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://wedentalboca.com/about/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-13"
+      }
+    }
+  ],
+  "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
+  "data_inicio": "2027-02-01",
+  "data_fim": "2027-02-01",
+  "total_posts": 1
+}
