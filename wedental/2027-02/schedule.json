@@ -47,10 +47,20 @@
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/general-check-up/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-16"
       }
+    },
+    {
+      "date": "2027-02-09",
+      "card": "17",
+      "filename": "F17-17_coffee-tea-and-enamel.jpg",
+      "description": "Professional teeth whitening in Boca Raton is made for stains from coffee, tea, wine and time. The dentist checks for cavities, gum issues and sensitivity before you start.\n\nWhitening works on natural enamel. It does not change the color of crowns, veneers or fillings, so it helps to ask first if you have any. Do you?\n\nBook a whitening consultation at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/teeth-whitening/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-02&utm_content=jan27-card-17"
+      }
     }
   ],
   "origem": "pasta 'Postagens Google Ficha' do cliente (ficha-fila-pasta.py)",
   "data_inicio": "2027-02-01",
-  "data_fim": "2027-02-07",
-  "total_posts": 4
+  "data_fim": "2027-02-09",
+  "total_posts": 5
 }
