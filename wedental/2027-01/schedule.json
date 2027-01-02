@@ -7,8 +7,8 @@
   "language": "en-US",
   "cadencia": "dia sim, dia nao",
   "data_inicio": "2027-01-02",
-  "data_fim": "2027-01-26",
-  "total_posts": 13,
+  "data_fim": "2027-01-28",
+  "total_posts": 14,
   "cta": {
     "actionType": "BOOK",
     "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01"
@@ -142,6 +142,16 @@
       "cta": {
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/full-mouth-dental-implants/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-10"
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "card": "11",
+      "filename": "F11-11_when-you-clench.jpg",
+      "description": "Clenching and grinding make the jaw muscles work harder than they should. At We Glow, the facial aesthetics side of We Dental in Boca Raton, Botox can be one option to help those muscles relax.\n\nIt is not right for everyone, and it starts with an evaluation of your bite and your jaw. Do you wake up with your teeth pressed together?\n\nRead our guide and talk to the team at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "LEARN_MORE",
+        "url": "https://wedentalboca.com/blog/botox-for-tmj-jaw-pain-boca-raton/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-11"
       }
     }
   ]
