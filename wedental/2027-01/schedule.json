@@ -7,8 +7,8 @@
   "language": "en-US",
   "cadencia": "dia sim, dia nao",
   "data_inicio": "2027-01-02",
-  "data_fim": "2027-01-06",
-  "total_posts": 3,
+  "data_fim": "2027-01-08",
+  "total_posts": 4,
   "cta": {
     "actionType": "BOOK",
     "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01"
@@ -42,6 +42,16 @@
       "cta": {
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=card-31"
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "card": "1",
+      "filename": "F01-01_all-on-4-explained.jpg",
+      "description": "All-on-4 in Boca Raton is a way to replace a full upper or lower row of teeth with a fixed arch held by dental implants. Two implants go in straight at the front and two go in at an angle at the back.\n\nNot every full-arch case uses exactly four. At We Dental, the number and position are planned after an exam and a 3D scan, usually four to six per arch. Do you know which option fits your jaw?\n\nBook a consultation at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/full-mouth-dental-implants/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-01"
       }
     }
   ]
