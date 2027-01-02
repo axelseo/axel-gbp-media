@@ -7,8 +7,8 @@
   "language": "en-US",
   "cadencia": "dia sim, dia nao",
   "data_inicio": "2027-01-02",
-  "data_fim": "2027-01-14",
-  "total_posts": 7,
+  "data_fim": "2027-01-16",
+  "total_posts": 8,
   "cta": {
     "actionType": "BOOK",
     "url": "https://wedentalboca.com/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01"
@@ -82,6 +82,16 @@
       "cta": {
         "actionType": "BOOK",
         "url": "https://wedentalboca.com/single-tooth-implant/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-04"
+      }
+    },
+    {
+      "date": "2027-01-16",
+      "card": "5",
+      "filename": "F05-05_gum-lift-or-contouring.jpg",
+      "description": "Gum lift and gum contouring are two names people in Boca Raton often use for the same goal: a more even gum line that shows more of the tooth.\n\nIt is often considered when gums cover part of the teeth or look higher on one side. Healthy gums come first, so the dentist examines you before recommending anything. Do your teeth look shorter than you think they are?\n\nBook a visit at We Dental in Boca Raton, Florida.",
+      "cta": {
+        "actionType": "BOOK",
+        "url": "https://wedentalboca.com/gum-contouring/?utm_source=gbp&utm_medium=post&utm_campaign=wedental-2027-01&utm_content=jan27-card-05"
       }
     }
   ]
